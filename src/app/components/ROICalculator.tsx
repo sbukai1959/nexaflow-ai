@@ -29,8 +29,7 @@ export function ROICalculator({
   const [hourlyCost, setHourlyCost] = useState(80);
   const [automationRate, setAutomationRate] = useState(60);
 
-  const hoursSaved =
-    employees * hoursPerWeek * 4.33 * (automationRate / 100);
+  const hoursSaved = employees * hoursPerWeek * 4.33 * (automationRate / 100);
 
   const monthlySavings = hoursSaved * hourlyCost;
   const yearlySavings = monthlySavings * 12;
@@ -43,36 +42,51 @@ export function ROICalculator({
     }).format(value);
   };
 
+  const inputClassName =
+    "w-full rounded-xl border border-slate-300 bg-white px-4 py-4 text-[#10243a] outline-none transition duration-200 focus:border-[#247cc9] focus:ring-4 focus:ring-[#247cc9]/10";
+
   return (
-    <section
-      id="roi"
-      className="relative overflow-hidden bg-[#f6f8fa] py-28"
-    >
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -left-32 top-10 h-80 w-80 rounded-full bg-[#287fca]/5 blur-3xl" />
-        <div className="absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-[#ef4036]/5 blur-3xl" />
-      </div>
+    <section id="roi" className="relative overflow-hidden bg-slate-50 py-32">
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
 
       <div className="relative mx-auto max-w-7xl px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <span className="inline-flex rounded-full bg-[#287fca]/10 px-5 py-2 text-sm font-semibold text-[#287fca]">
-            {badge}
-          </span>
+          <div className="inline-flex items-center gap-3 rounded-full border border-[#247cc9]/20 bg-white px-5 py-2 shadow-sm">
+            <span className="h-2 w-2 rounded-full bg-[#ef4036]" />
 
-          <h2 className="mt-6 text-4xl font-extrabold tracking-tight text-[#00182e] sm:text-5xl">
+            <span className="text-sm font-semibold tracking-wide text-[#247cc9]">
+              {badge}
+            </span>
+          </div>
+
+          <h2 className="mt-7 text-4xl font-extrabold tracking-tight text-[#10243a] sm:text-5xl lg:text-6xl">
             {title}
           </h2>
 
-          <p className="mt-6 text-lg leading-8 text-slate-600">
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-600">
             {description}
           </p>
         </div>
 
-        <div className="mt-16 grid gap-8 lg:grid-cols-2">
-          <div className="rounded-[28px] border border-slate-200 bg-white p-8 shadow-[0_20px_60px_rgba(0,24,46,0.08)] sm:p-10">
+        <div className="mt-20 grid gap-8 lg:grid-cols-2">
+          <div className="rounded-[28px] border border-slate-200 bg-white p-8 shadow-[0_20px_60px_rgba(16,36,58,0.06)] sm:p-10">
+            <div className="mb-8 flex items-center gap-3">
+              <div className="h-10 w-1 rounded-full bg-[#247cc9]" />
+
+              <div>
+                <p className="text-sm font-semibold uppercase tracking-wider text-[#247cc9]">
+                  נתוני החישוב
+                </p>
+
+                <p className="text-xl font-bold text-[#10243a]">
+                  התאימו את הנתונים לעסק שלכם
+                </p>
+              </div>
+            </div>
+
             <div className="space-y-7">
               <label className="block">
-                <span className="mb-3 block text-sm font-semibold text-[#00182e]">
+                <span className="mb-3 block text-sm font-semibold text-[#10243a]">
                   {labels.employees}
                 </span>
 
@@ -83,12 +97,12 @@ export function ROICalculator({
                   onChange={(event) =>
                     setEmployees(Number(event.target.value) || 1)
                   }
-                  className="w-full rounded-xl border border-slate-300 bg-[#f8fafc] px-4 py-4 text-[#00182e] outline-none transition focus:border-[#287fca] focus:bg-white focus:ring-4 focus:ring-[#287fca]/10"
+                  className={inputClassName}
                 />
               </label>
 
               <label className="block">
-                <span className="mb-3 block text-sm font-semibold text-[#00182e]">
+                <span className="mb-3 block text-sm font-semibold text-[#10243a]">
                   {labels.hoursPerWeek}
                 </span>
 
@@ -99,12 +113,12 @@ export function ROICalculator({
                   onChange={(event) =>
                     setHoursPerWeek(Number(event.target.value) || 1)
                   }
-                  className="w-full rounded-xl border border-slate-300 bg-[#f8fafc] px-4 py-4 text-[#00182e] outline-none transition focus:border-[#287fca] focus:bg-white focus:ring-4 focus:ring-[#287fca]/10"
+                  className={inputClassName}
                 />
               </label>
 
               <label className="block">
-                <span className="mb-3 block text-sm font-semibold text-[#00182e]">
+                <span className="mb-3 block text-sm font-semibold text-[#10243a]">
                   {labels.hourlyCost}
                 </span>
 
@@ -115,15 +129,15 @@ export function ROICalculator({
                   onChange={(event) =>
                     setHourlyCost(Number(event.target.value) || 1)
                   }
-                  className="w-full rounded-xl border border-slate-300 bg-[#f8fafc] px-4 py-4 text-[#00182e] outline-none transition focus:border-[#287fca] focus:bg-white focus:ring-4 focus:ring-[#287fca]/10"
+                  className={inputClassName}
                 />
               </label>
 
               <label className="block">
-                <span className="mb-4 flex items-center justify-between text-sm font-semibold text-[#00182e]">
+                <span className="mb-4 flex items-center justify-between gap-4 text-sm font-semibold text-[#10243a]">
                   <span>{labels.automationRate}</span>
 
-                  <span className="rounded-full bg-[#e8f3fb] px-4 py-1.5 font-bold text-[#287fca]">
+                  <span className="rounded-full border border-[#247cc9]/20 bg-white px-4 py-1.5 font-bold text-[#247cc9]">
                     {automationRate}%
                   </span>
                 </span>
@@ -137,60 +151,66 @@ export function ROICalculator({
                   onChange={(event) =>
                     setAutomationRate(Number(event.target.value))
                   }
-                  className="w-full cursor-pointer accent-[#287fca]"
+                  className="w-full cursor-pointer accent-[#247cc9]"
                 />
               </label>
             </div>
           </div>
 
-          <div className="rounded-[28px] border border-slate-200 bg-white p-8 shadow-[0_20px_60px_rgba(0,24,46,0.08)] sm:p-10">
+          <div className="rounded-[28px] border border-slate-200 bg-white p-8 shadow-[0_20px_60px_rgba(16,36,58,0.06)] sm:p-10">
             <div className="mb-8 flex items-center gap-3">
               <div className="h-10 w-1 rounded-full bg-[#ef4036]" />
 
               <div>
-                <p className="text-sm font-semibold uppercase tracking-wider text-[#287fca]">
+                <p className="text-sm font-semibold uppercase tracking-wider text-[#247cc9]">
                   NexaFlow ROI
                 </p>
 
-                <p className="text-xl font-bold text-[#00182e]">
+                <p className="text-xl font-bold text-[#10243a]">
                   תוצאות החיסכון המשוער
                 </p>
               </div>
             </div>
 
-            <div className="space-y-5">
-              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
+              <div className="p-6">
                 <p className="text-sm font-medium text-slate-500">
                   {labels.monthlySavings}
                 </p>
 
-                <p className="mt-2 text-4xl font-extrabold text-[#00182e]">
+                <p className="mt-2 text-4xl font-extrabold tracking-tight text-[#10243a]">
                   {formatCurrency(monthlySavings)}
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div className="p-6">
                 <p className="text-sm font-medium text-slate-500">
                   {labels.yearlySavings}
                 </p>
 
-                <p className="mt-2 text-4xl font-extrabold text-[#00182e]">
+                <p className="mt-2 text-4xl font-extrabold tracking-tight text-[#10243a]">
                   {formatCurrency(yearlySavings)}
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+              <div className="p-6">
                 <p className="text-sm font-medium text-slate-500">
                   {labels.hoursSaved}
                 </p>
 
-                <p className="mt-2 text-4xl font-extrabold text-[#287fca]">
-                  {Math.round(hoursSaved)}
-                </p>
+                <div className="mt-2 flex items-end gap-3">
+                  <p className="text-4xl font-extrabold tracking-tight text-[#247cc9]">
+                    {Math.round(hoursSaved)}
+                  </p>
+
+                  <span className="pb-1 text-sm font-semibold text-slate-500">
+                    שעות בחודש
+                  </span>
+                </div>
               </div>
             </div>
 
-            <p className="mt-6 text-sm leading-6 text-slate-500">
+            <p className="mt-6 border-t border-slate-200 pt-6 text-sm leading-6 text-slate-500">
               {labels.disclaimer}
             </p>
           </div>

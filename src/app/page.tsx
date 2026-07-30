@@ -4,6 +4,9 @@ import { useState } from "react";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Services from "./components/Services";
+import AutomationSolutions from "./components/AutomationSolutions";
+import TrustedTechnologies from "./components/TrustedTechnologies";
+import CaseStudy from "./components/CaseStudy";
 import Process from "./components/Process";
 import { ROICalculator } from "./components/ROICalculator";
 import { translations } from "./data/translations";
@@ -21,12 +24,9 @@ export default function Home() {
   return (
     <main
       dir={language === "he" ? "rtl" : "ltr"}
-      className="min-h-screen bg-[#050816]"
+      className="min-h-screen bg-white"
     >
-      <Header
-        language={language}
-        onLanguageChange={toggleLanguage}
-      />
+      <Header language={language} onLanguageChange={toggleLanguage} />
 
       <Hero
         language={language}
@@ -46,6 +46,12 @@ export default function Home() {
         description={text.services.description}
         items={text.services.items}
       />
+
+      <AutomationSolutions language={language} />
+
+      <TrustedTechnologies language={language} />
+
+      <CaseStudy language={language} />
 
       <Process
         badge={text.process.badge}
