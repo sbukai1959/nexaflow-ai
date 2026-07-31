@@ -5,12 +5,14 @@ import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Services from "./components/Services";
 import AutomationSolutions from "./components/AutomationSolutions";
-import TrustedTechnologies from "./components/TrustedTechnologies";
-import CaseStudy from "./components/CaseStudy";
 import Process from "./components/Process";
-import { ROICalculator } from "./components/ROICalculator";
 import { translations } from "./data/translations";
+import Contact from "./components/Contact";
+import CaseStudy from "./components/CaseStudy";
+import { ROICalculator } from "./components/ROICalculator";
 import Pricing from "./components/Pricing";
+import Footer from "./components/Footer";
+import FAQ from "./components/FAQ";
 
 type Language = "he" | "en";
 
@@ -41,33 +43,21 @@ export default function Home() {
         steps={text.hero.steps}
       />
 
-      <Services
-        badge={text.services.badge}
-        title={text.services.title}
-        description={text.services.description}
-        items={text.services.items}
-      />
+      <Services language={language} />
 
       <AutomationSolutions language={language} />
 
-      <TrustedTechnologies language={language} />
+      <Process language={language} />
 
       <CaseStudy language={language} />
 
-      <Process
-        badge={text.process.badge}
-        title={text.process.title}
-        description={text.process.description}
-        steps={text.process.steps}
-      />
+      <ROICalculator language={language} />
 
-      <ROICalculator
-        badge={text.roi.badge}
-        title={text.roi.title}
-        description={text.roi.description}
-        labels={text.roi.labels}
-      />
       <Pricing language={language} />
+
+      <Contact language={language} />
+      <FAQ language={language} />
+      <Footer language={language} />
     </main>
   );
 }

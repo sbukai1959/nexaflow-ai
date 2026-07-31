@@ -1,4 +1,3 @@
-<Pricing language="he" />;
 import React from "react";
 
 type Language = "he" | "en";
@@ -11,10 +10,8 @@ type Plan = {
   name: string;
   badge?: string;
   description: string;
-  originalSetupPrice: string;
-  launchSetupPrice: string;
-  monthlyPrice: string;
-  monthlyPrefix?: string;
+  suitableFor: string;
+  outcome: string;
   features: string[];
   buttonLabel: string;
   highlighted?: boolean;
@@ -22,148 +19,165 @@ type Plan = {
 
 const pricingContent = {
   he: {
-    eyebrow: "תמחור שקוף ופשוט",
-    title: "פתרונות AI ואוטומציה לכל שלב בעסק",
+    eyebrow: "מסלולי עבודה מותאמים לעסק",
+    title: "פתרון מדויק לכל שלב בצמיחה",
     subtitle:
-      "בחרו את החבילה שמתאימה להיקף הפעילות שלכם. כל חבילה כוללת אפיון, הקמה, הטמעה וליווי מקצועי.",
-    offerTitle: "מבצע השקה ל־10 הלקוחות הראשונים",
-    offerText: "30% הנחה על עלות ההקמה + אפיון עסקי ללא עלות",
-    offerNote: "מספר המקומות מוגבל",
-    setupLabel: "עלות הקמה חד־פעמית",
-    monthlyLabel: "לחודש",
+      "כל עסק עובד אחרת. לכן אנחנו מתחילים באפיון קצר, בוחרים את המסלול המתאים ובונים פתרון שמותאם לתהליכים, למערכות ולמטרות שלכם.",
+    offerTitle: "מתחילים באפיון עסקי ללא עלות",
+    offerText:
+      "נזהה יחד את התהליכים שגוזלים זמן ונבדוק היכן אוטומציה ו־AI יכולים לייצר את הערך הגבוה ביותר.",
+    offerNote: "ללא התחייבות",
+    suitableForLabel: "מתאים ל־",
+    outcomeLabel: "התוצאה העסקית",
+    includesLabel: "מה כולל המסלול",
     plans: [
       {
         name: "Starter",
-        description: "לעסקים שרוצים להתחיל נכון עם אוטומציות ממוקדות.",
-        originalSetupPrice: "₪5,900",
-        launchSetupPrice: "₪4,130",
-        monthlyPrice: "₪890",
+        description:
+          "כניסה ממוקדת לעולם האוטומציה עם תהליך אחד משמעותי שמייצר תוצאה מהירה.",
+        suitableFor: "עסקים שרוצים להתחיל נכון ולפתור צוואר בקבוק ברור.",
+        outcome:
+          "פחות עבודה ידנית, פחות טעויות ותהליך אחד שעובד בצורה מסודרת ואוטומטית.",
         features: [
-          "עד 2 תהליכי אוטומציה",
-          "חיבור של עד 3 מערכות",
-          "Dashboard בסיסי",
-          "אינטגרציה ל־CRM",
-          "תמיכה ותחזוקה חודשית",
-        ],
-        buttonLabel: "התחילו עכשיו",
-      },
-      {
-        name: "Professional",
-        badge: "הפופולרית ביותר",
-        description: "לעסקים שרוצים לחבר מערכות, לידים ותהליכי AI.",
-        originalSetupPrice: "₪9,900",
-        launchSetupPrice: "₪6,930",
-        monthlyPrice: "₪1,590",
-        features: [
-          "עד 5 תהליכי אוטומציה",
-          "סוכן AI אחד",
-          "Monday / Make / CRM",
-          "אינטגרציית WhatsApp",
-          "Dashboard מתקדם",
-          "תמיכה בעדיפות גבוהה",
-        ],
-        buttonLabel: "בחרו בחבילה",
-        highlighted: true,
-      },
-      {
-        name: "Enterprise",
-        description: "לחברות עם תהליכים מורכבים, מחלקות ואינטגרציות מתקדמות.",
-        originalSetupPrice: "₪18,900",
-        launchSetupPrice: "₪13,230",
-        monthlyPrice: "₪2,990",
-        monthlyPrefix: "החל מ־",
-        features: [
-          "פתרון מותאם אישית",
-          "מספר סוכני AI",
-          "API ואינטגרציות מתקדמות",
-          "חיבור למערכות ERP",
-          "Dashboard ניהולי",
-          "מנהל פרויקט ו־SLA",
+          "אפיון תהליך עסקי ממוקד",
+          "אוטומציה של תהליך מרכזי",
+          "חיבור בין המערכות הקיימות",
+          "Dashboard בסיסי ומעקב",
+          "הטמעה והדרכת הצוות",
+          "תמיכה לאחר העלייה לאוויר",
         ],
         buttonLabel: "קבלו הצעת מחיר",
       },
-    ] as Plan[],
-    benefits: [
-      "ללא התחייבות ארוכת טווח",
-      "הטמעה מלאה בעסק",
-      "תמיכה ועדכונים שוטפים",
-      "אפשרות להרחבה בכל שלב",
-    ],
-    disclaimer:
-      "המחירים אינם כוללים מע״מ ועלויות שימוש בשירותי צד שלישי כגון OpenAI, WhatsApp, Make, Monday או מערכות נוספות. המחיר הסופי נקבע לאחר אפיון קצר.",
-  },
-  en: {
-    eyebrow: "Simple, transparent pricing",
-    title: "AI and automation solutions for every stage of your business",
-    subtitle:
-      "Choose the package that fits your operation. Every plan includes discovery, implementation, deployment and professional support.",
-    offerTitle: "Launch offer for the first 10 clients",
-    offerText: "30% off the setup fee + free business discovery",
-    offerNote: "Limited availability",
-    setupLabel: "One-time setup fee",
-    monthlyLabel: "per month",
-    plans: [
       {
-        name: "Starter",
-        description: "For businesses ready to begin with focused automation.",
-        originalSetupPrice: "₪5,900",
-        launchSetupPrice: "₪4,130",
-        monthlyPrice: "₪890",
-        features: [
-          "Up to 2 automation workflows",
-          "Connect up to 3 systems",
-          "Basic dashboard",
-          "CRM integration",
-          "Monthly support and maintenance",
-        ],
-        buttonLabel: "Get started",
-      },
-      {
-        name: "Professional",
-        badge: "Most popular",
+        name: "Business",
+        badge: "המסלול המומלץ",
         description:
-          "For businesses connecting systems, leads and AI workflows.",
-        originalSetupPrice: "₪9,900",
-        launchSetupPrice: "₪6,930",
-        monthlyPrice: "₪1,590",
+          "מערכת אוטומציה רחבה שמחברת בין לידים, משימות, מידע ותהליכים עסקיים.",
+        suitableFor:
+          "עסקים שרוצים לשפר כמה תהליכים במקביל וליצור סביבת עבודה מחוברת.",
+        outcome:
+          "מערכות שמדברות זו עם זו, תגובה מהירה יותר ושליטה טובה יותר בפעילות.",
         features: [
-          "Up to 5 automation workflows",
-          "One AI agent",
-          "Monday / Make / CRM",
-          "WhatsApp integration",
-          "Advanced dashboard",
-          "Priority support",
+          "אפיון של מספר תהליכים",
+          "אוטומציות בין מחלקות ומערכות",
+          "שילוב סוכן AI לפי הצורך",
+          "חיבור ל־Monday, Make, CRM ו־WhatsApp",
+          "Dashboard ניהולי מתקדם",
+          "התראות, דוחות ובקרות",
+          "תמיכה בעדיפות גבוהה",
         ],
-        buttonLabel: "Choose plan",
+        buttonLabel: "קבעו פגישת אפיון",
         highlighted: true,
       },
       {
         name: "Enterprise",
         description:
-          "For complex processes, departments and advanced integrations.",
-        originalSetupPrice: "₪18,900",
-        launchSetupPrice: "₪13,230",
-        monthlyPrice: "₪2,990",
-        monthlyPrefix: "From ",
+          "פתרון מקיף לארגונים עם תהליכים מורכבים, מספר מחלקות ואינטגרציות מתקדמות.",
+        suitableFor:
+          "חברות שזקוקות למערכת מותאמת אישית, תשתית יציבה וליווי ארוך טווח.",
+        outcome:
+          "תמונה ניהולית מלאה, סטנדרטיזציה של תהליכים ותשתית שניתנת להרחבה.",
         features: [
-          "Custom-built solution",
-          "Multiple AI agents",
-          "Advanced API integrations",
-          "ERP integrations",
-          "Management dashboard",
-          "Project manager and SLA",
+          "ארכיטקטורת פתרון מותאמת אישית",
+          "מספר תהליכים וסוכני AI",
+          "API ואינטגרציות מתקדמות",
+          "חיבור למערכות ERP ו־CRM",
+          "Dashboard ניהולי לפי תפקידים",
+          "הרשאות, תיעוד ובקרות",
+          "מנהל פרויקט וליווי שוטף",
         ],
-        buttonLabel: "Request a quote",
+        buttonLabel: "דברו איתנו",
       },
     ] as Plan[],
     benefits: [
-      "No long-term commitment",
-      "Full business implementation",
-      "Ongoing support and updates",
-      "Easy to scale at any stage",
+      "אפיון לפני התחייבות",
+      "פתרון מותאם לעסק",
+      "הטמעה והדרכת צוות",
+      "אפשרות להתרחב בכל שלב",
     ],
     disclaimer:
-      "Prices exclude VAT and third-party usage fees such as OpenAI, WhatsApp, Make, Monday or other platforms. Final pricing is determined after a short discovery call.",
+      "כל פתרון מתומחר בהתאם להיקף העבודה, מספר התהליכים, המערכות והאינטגרציות הנדרשות. לאחר שיחת אפיון קצרה תקבלו הצעת מחיר מדויקת וברורה, ללא התחייבות.",
+  },
+  en: {
+    eyebrow: "Service plans built around your business",
+    title: "The right solution for every stage of growth",
+    subtitle:
+      "Every business works differently. We begin with a short discovery session, select the right engagement model and build a solution around your processes, systems and goals.",
+    offerTitle: "Start with a free business discovery session",
+    offerText:
+      "Together, we identify the processes that consume the most time and determine where automation and AI can create the greatest value.",
+    offerNote: "No obligation",
+    suitableForLabel: "Best for",
+    outcomeLabel: "Business outcome",
+    includesLabel: "What is included",
+    plans: [
+      {
+        name: "Starter",
+        description:
+          "A focused entry into automation with one high-impact process designed to deliver a fast result.",
+        suitableFor:
+          "Businesses ready to remove one clear operational bottleneck.",
+        outcome:
+          "Less manual work, fewer errors and one structured process that runs automatically.",
+        features: [
+          "Focused business process discovery",
+          "Automation of one key process",
+          "Connection between existing systems",
+          "Basic dashboard and tracking",
+          "Implementation and team onboarding",
+          "Post-launch support",
+        ],
+        buttonLabel: "Request a quote",
+      },
+      {
+        name: "Business",
+        badge: "Recommended",
+        description:
+          "A broader automation system connecting leads, tasks, data and business processes.",
+        suitableFor:
+          "Businesses improving several workflows and creating a connected work environment.",
+        outcome:
+          "Connected systems, faster response times and stronger operational control.",
+        features: [
+          "Discovery across multiple processes",
+          "Cross-system and cross-team automations",
+          "AI agent integration where relevant",
+          "Monday, Make, CRM and WhatsApp integrations",
+          "Advanced management dashboard",
+          "Alerts, reports and controls",
+          "Priority support",
+        ],
+        buttonLabel: "Book a discovery call",
+        highlighted: true,
+      },
+      {
+        name: "Enterprise",
+        description:
+          "A comprehensive solution for organizations with complex workflows, multiple departments and advanced integrations.",
+        suitableFor:
+          "Companies requiring a custom system, robust infrastructure and long-term support.",
+        outcome:
+          "Full management visibility, standardized processes and a scalable operating foundation.",
+        features: [
+          "Custom solution architecture",
+          "Multiple workflows and AI agents",
+          "Advanced API integrations",
+          "ERP and CRM integrations",
+          "Role-based management dashboards",
+          "Permissions, documentation and controls",
+          "Dedicated project management",
+        ],
+        buttonLabel: "Talk to us",
+      },
+    ] as Plan[],
+    benefits: [
+      "Discovery before commitment",
+      "Built around your business",
+      "Implementation and team training",
+      "Easy to expand over time",
+    ],
+    disclaimer:
+      "Every solution is priced according to project scope, number of processes, systems and required integrations. After a short discovery call, you will receive a clear and accurate proposal with no obligation.",
   },
 };
 
@@ -207,6 +221,25 @@ function SparkIcon() {
   );
 }
 
+function ArrowIcon({ isHebrew }: { isHebrew: boolean }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 20 20"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      className={`h-4 w-4 ${isHebrew ? "rotate-180" : ""}`}
+    >
+      <path
+        d="M4 10h12M11 5l5 5-5 5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
 export default function Pricing({ language = "he" }: PricingProps) {
   const content = pricingContent[language];
   const isHebrew = language === "he";
@@ -215,15 +248,21 @@ export default function Pricing({ language = "he" }: PricingProps) {
     <section
       id="pricing"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-white py-24 sm:py-28"
+      className="relative overflow-hidden bg-white py-24 sm:py-28 lg:py-32"
     >
-      <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div className="pointer-events-none absolute inset-0">
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
+        <div className="absolute -left-40 top-20 h-96 w-96 rounded-full bg-blue-100/50 blur-3xl" />
+        <div className="absolute -right-40 bottom-10 h-96 w-96 rounded-full bg-slate-100 blur-3xl" />
+      </div>
+
+      <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-sm font-bold tracking-[0.18em] text-blue-700 uppercase">
+          <p className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-blue-700">
             {content.eyebrow}
           </p>
 
-          <h2 className="text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
+          <h2 className="text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
             {content.title}
           </h2>
 
@@ -232,10 +271,10 @@ export default function Pricing({ language = "he" }: PricingProps) {
           </p>
         </div>
 
-        <div className="mx-auto mt-10 max-w-5xl rounded-3xl border border-red-200 bg-red-50 px-5 py-5 shadow-sm sm:px-7">
+        <div className="mx-auto mt-10 max-w-5xl rounded-3xl border border-blue-200 bg-blue-50/70 px-5 py-5 shadow-sm sm:px-7">
           <div className="flex flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-start">
-            <div className="flex items-center gap-3 text-red-700">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white shadow-sm">
+            <div className="flex items-center gap-3 text-blue-800">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white shadow-sm">
                 <SparkIcon />
               </div>
 
@@ -243,13 +282,13 @@ export default function Pricing({ language = "he" }: PricingProps) {
                 <p className="text-base font-extrabold sm:text-lg">
                   {content.offerTitle}
                 </p>
-                <p className="mt-1 text-sm font-medium text-red-700/80 sm:text-base">
+                <p className="mt-1 text-sm font-medium text-blue-800/75 sm:text-base">
                   {content.offerText}
                 </p>
               </div>
             </div>
 
-            <span className="rounded-full border border-red-200 bg-white px-4 py-2 text-sm font-bold text-red-700">
+            <span className="rounded-full border border-blue-200 bg-white px-4 py-2 text-sm font-bold text-blue-700">
               {content.offerNote}
             </span>
           </div>
@@ -259,7 +298,7 @@ export default function Pricing({ language = "he" }: PricingProps) {
           {content.plans.map((plan) => (
             <article
               key={plan.name}
-              className={`group relative flex h-full flex-col rounded-3xl border bg-white p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8 ${
+              className={`group relative flex h-full flex-col rounded-[28px] border bg-white p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8 ${
                 plan.highlighted
                   ? "border-blue-600 shadow-xl ring-1 ring-blue-600"
                   : "border-slate-200 shadow-sm"
@@ -272,62 +311,59 @@ export default function Pricing({ language = "he" }: PricingProps) {
               )}
 
               <div className={plan.badge ? "pt-3" : ""}>
-                <h3 className="text-2xl font-bold text-slate-950">
+                <h3 className="text-2xl font-extrabold text-slate-950">
                   {plan.name}
                 </h3>
 
-                <p className="mt-3 min-h-[52px] text-sm leading-6 text-slate-600">
+                <p className="mt-3 min-h-[72px] text-sm leading-6 text-slate-600">
                   {plan.description}
                 </p>
               </div>
 
-              <div className="mt-7 border-y border-slate-100 py-6">
-                <div className="flex items-end gap-3">
-                  <span className="text-4xl font-extrabold tracking-tight text-slate-950">
-                    {plan.launchSetupPrice}
-                  </span>
-                  <span className="pb-1 text-base font-semibold text-slate-400 line-through">
-                    {plan.originalSetupPrice}
-                  </span>
+              <div className="mt-7 space-y-5 border-y border-slate-100 py-6">
+                <div>
+                  <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-blue-700">
+                    {content.suitableForLabel}
+                  </p>
+                  <p className="mt-2 text-sm leading-6 text-slate-700">
+                    {plan.suitableFor}
+                  </p>
                 </div>
 
-                <p className="mt-2 text-sm font-medium text-slate-500">
-                  {content.setupLabel}
-                </p>
-
-                <div className="mt-5 flex items-baseline gap-1">
-                  {plan.monthlyPrefix && (
-                    <span className="text-sm font-semibold text-slate-500">
-                      {plan.monthlyPrefix}
-                    </span>
-                  )}
-                  <span className="text-2xl font-bold text-blue-700">
-                    {plan.monthlyPrice}
-                  </span>
-                  <span className="text-sm font-medium text-slate-500">
-                    / {content.monthlyLabel}
-                  </span>
+                <div>
+                  <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-blue-700">
+                    {content.outcomeLabel}
+                  </p>
+                  <p className="mt-2 text-sm font-semibold leading-6 text-slate-900">
+                    {plan.outcome}
+                  </p>
                 </div>
               </div>
 
-              <ul className="mt-7 flex-1 space-y-4">
-                {plan.features.map((feature) => (
-                  <li
-                    key={feature}
-                    className="flex items-start gap-3 text-sm leading-6 text-slate-700"
-                  >
-                    <CheckIcon />
-                    <span>{feature}</span>
-                  </li>
-                ))}
-              </ul>
+              <div className="mt-7">
+                <p className="text-sm font-extrabold text-slate-950">
+                  {content.includesLabel}
+                </p>
+
+                <ul className="mt-5 space-y-4">
+                  {plan.features.map((feature) => (
+                    <li
+                      key={feature}
+                      className="flex items-start gap-3 text-sm leading-6 text-slate-700"
+                    >
+                      <CheckIcon />
+                      <span>{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
 
               <a
-                href={`#contact?plan=${encodeURIComponent(plan.name)}`}
+                href="#contact"
                 onClick={() => {
                   localStorage.setItem("selectedPlan", plan.name);
                 }}
-                className={`mt-8 inline-flex min-h-12 items-center justify-center rounded-2xl px-5 py-3 text-sm font-extrabold transition focus:outline-none focus:ring-4 ${
+                className={`mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl px-5 py-3 text-sm font-extrabold transition focus:outline-none focus:ring-4 ${
                   plan.highlighted
                     ? "bg-blue-700 text-white shadow-lg shadow-blue-700/20 hover:bg-blue-800 focus:ring-blue-200"
                     : "border border-slate-300 bg-white text-slate-950 hover:border-blue-700 hover:text-blue-700 focus:ring-slate-200"
@@ -336,6 +372,7 @@ export default function Pricing({ language = "he" }: PricingProps) {
                 <span className={plan.highlighted ? "text-white" : ""}>
                   {plan.buttonLabel}
                 </span>
+                <ArrowIcon isHebrew={isHebrew} />
               </a>
             </article>
           ))}
@@ -353,9 +390,11 @@ export default function Pricing({ language = "he" }: PricingProps) {
           ))}
         </div>
 
-        <p className="mx-auto mt-8 max-w-4xl text-center text-xs leading-6 text-slate-500 sm:text-sm">
-          {content.disclaimer}
-        </p>
+        <div className="mx-auto mt-8 max-w-4xl rounded-2xl border border-slate-200 bg-white px-5 py-5 text-center shadow-sm sm:px-7">
+          <p className="text-sm leading-7 text-slate-600">
+            {content.disclaimer}
+          </p>
+        </div>
       </div>
     </section>
   );
