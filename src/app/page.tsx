@@ -10,6 +10,7 @@ import CaseStudy from "./components/CaseStudy";
 import Process from "./components/Process";
 import { ROICalculator } from "./components/ROICalculator";
 import { translations } from "./data/translations";
+import Pricing from "./components/Pricing";
 
 type Language = "he" | "en";
 
@@ -66,6 +67,7 @@ export default function Home() {
         description={text.roi.description}
         labels={text.roi.labels}
       />
+      <Pricing language={language} />
     </main>
   );
 }

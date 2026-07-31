@@ -21,7 +21,7 @@ const content = {
       "פרויקט אמיתי שנבנה עבור חברה תעשייתית, במטרה לרכז תהליכים, נתונים ופעולות יומיומיות בתוך מערכת אחת חכמה.",
     company: "חברה תעשייתית מובילה",
     companyDescription:
-      "יצרנית מערכות וציוד לשינוע, ערבול ואחסון חומרים לתעשייה.",
+      "חברה תעשייתית ותיקה המנהלת פרויקטים מורכבים, תהליכי ייצור, רכש, כספים ותפעול.",
     challengeTitle: "האתגר",
     challenge:
       "המידע העסקי היה מפוזר בין אימיילים, קבצים, מערכות ניהול ותהליכים ידניים. מעקב אחר פרויקטים, הזמנות, חשבוניות, רכש ומשימות דרש זמן רב והקשה על קבלת תמונת מצב מלאה.",
@@ -58,10 +58,10 @@ const content = {
       { name: "ERP" },
     ] as Technology[],
     projects: [
-      { name: "מערכת ערבול תעשייתית", status: "בביצוע", progress: 78 },
-      { name: "מסוע בורגי לקו ייצור", status: "בתכנון", progress: 52 },
-      { name: "מערכת סינון אבק", status: "בבדיקה", progress: 89 },
-      { name: "מיכל אחסון נירוסטה", status: "ברכש", progress: 64 },
+      { name: "פרויקט לקוח אסטרטגי", status: "בביצוע", progress: 78 },
+      { name: "תהליך תפעולי חדש", status: "בתכנון", progress: 52 },
+      { name: "מערכת בקרה ארגונית", status: "בבדיקה", progress: 89 },
+      { name: "פרויקט רכש ותשתיות", status: "ברכש", progress: 64 },
     ],
     activity: [
       {
@@ -89,7 +89,7 @@ const content = {
       "A real project built for an industrial company to centralize processes, data and daily operations inside one intelligent system.",
     company: "Leading Industrial Company",
     companyDescription:
-      "A manufacturer of industrial material handling, mixing and storage systems.",
+      "An established industrial company managing complex projects across production, purchasing, finance and operations.",
     challengeTitle: "The challenge",
     challenge:
       "Business information was spread across emails, files, management platforms and manual processes. Tracking projects, orders, invoices, purchasing and tasks required significant time and made it difficult to maintain a complete operational view.",
@@ -126,11 +126,11 @@ const content = {
       { name: "ERP" },
     ] as Technology[],
     projects: [
-      { name: "Industrial Mixing System", status: "In progress", progress: 78 },
-      { name: "Production Screw Conveyor", status: "Planning", progress: 52 },
-      { name: "Dust Filtration System", status: "Review", progress: 89 },
+      { name: "Strategic Client Project", status: "In progress", progress: 78 },
+      { name: "New Operational Process", status: "Planning", progress: 52 },
+      { name: "Enterprise Control System", status: "Review", progress: 89 },
       {
-        name: "Stainless Steel Storage Tank",
+        name: "Purchasing and Infrastructure Project",
         status: "Purchasing",
         progress: 64,
       },
