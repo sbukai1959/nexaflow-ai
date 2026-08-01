@@ -1,34 +1,29 @@
 @import "tailwindcss";
 
 :root {
-  /* Backgrounds */
-  --background: #ffffff;
-  --background-soft: #f7f8fa;
-  --background-muted: #eef2f6;
-  --background-card: #ffffff;
+  --background: #020817;
+  --background-soft: #050d1c;
+  --background-muted: #071326;
+  --background-card: #08172c;
 
-  /* Dark brand colors */
-  --navy-950: #00182e;
-  --navy-900: #071f36;
-  --navy-850: #102a43;
-  --navy-800: #16354f;
+  --navy-950: #020817;
+  --navy-900: #04101f;
+  --navy-850: #07172b;
+  --navy-800: #0a203b;
 
-  /* Brand colors */
-  --brand-blue: #287fca;
-  --brand-blue-light: #55a3df;
-  --brand-blue-soft: #e8f3fb;
+  --brand-blue: #0787ff;
+  --brand-blue-light: #2db8ff;
+  --brand-blue-soft: rgba(7, 135, 255, 0.12);
   --brand-red: #ef4036;
 
-  /* Text colors */
-  --foreground: #00182e;
-  --text-muted: #667085;
-  --text-soft: #98a2b3;
-  --text-light: #e7edf4;
+  --foreground: #f7fbff;
+  --text-muted: #aab8ca;
+  --text-soft: #75869d;
+  --text-light: #e7f0fb;
 
-  /* Borders */
-  --border-light: #dce4ec;
-  --border-medium: #cbd5e1;
-  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-light: rgba(66, 153, 255, 0.16);
+  --border-medium: rgba(66, 153, 255, 0.28);
+  --border-dark: rgba(255, 255, 255, 0.1);
 }
 
 @theme inline {
@@ -56,7 +51,19 @@ body {
   min-height: 100%;
   margin: 0;
   padding: 0;
-  background: var(--background);
+  background:
+    radial-gradient(
+      circle at 15% 0%,
+      rgba(7, 135, 255, 0.08),
+      transparent 28rem
+    ),
+    radial-gradient(
+      circle at 85% 18%,
+      rgba(53, 215, 255, 0.05),
+      transparent 32rem
+    ),
+    var(--background);
+
   color: var(--foreground);
   font-family: var(--font-main), Arial, Helvetica, sans-serif;
   font-weight: 400;
@@ -137,4 +144,194 @@ canvas {
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--brand-blue);
+}
+/* ================================
+   NexaFlow Dark Design System
+   Add this block at the END of globals.css
+================================ */
+
+.nexa-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 12% 10%,
+      rgba(7, 135, 255, 0.1),
+      transparent 28rem
+    ),
+    radial-gradient(
+      circle at 88% 82%,
+      rgba(53, 215, 255, 0.07),
+      transparent 32rem
+    ),
+    #04101f;
+  color: #ffffff;
+}
+
+.nexa-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.13;
+  background-image:
+    linear-gradient(rgba(41, 139, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(41, 139, 255, 0.055) 1px, transparent 1px);
+  background-size: 58px 58px;
+}
+
+.nexa-section-line {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(22, 140, 255, 0.34),
+    transparent
+  );
+}
+
+.nexa-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  border: 1px solid rgba(22, 140, 255, 0.3);
+  border-radius: 9999px;
+  background: rgba(7, 135, 255, 0.1);
+  padding: 0.5rem 1.25rem;
+  color: #7fcfff;
+  box-shadow: 0 0 24px rgba(7, 135, 255, 0.1);
+  backdrop-filter: blur(16px);
+}
+
+.nexa-badge-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: #35d7ff;
+  box-shadow: 0 0 12px rgba(53, 215, 255, 0.85);
+}
+
+.nexa-title {
+  color: #ffffff;
+}
+
+.nexa-description {
+  color: #b7c4d5;
+}
+
+.nexa-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(22, 140, 255, 0.16);
+  border-radius: 28px;
+  background: linear-gradient(
+    145deg,
+    rgba(10, 26, 49, 0.96),
+    rgba(6, 18, 37, 0.96)
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.025),
+    0 24px 70px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(18px);
+  transition:
+    transform 300ms ease,
+    border-color 300ms ease,
+    box-shadow 300ms ease,
+    background 300ms ease;
+}
+
+.nexa-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(53, 215, 255, 0.36);
+  background: linear-gradient(
+    145deg,
+    rgba(12, 33, 61, 0.98),
+    rgba(7, 22, 43, 0.98)
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.035),
+    0 28px 80px rgba(7, 135, 255, 0.15);
+}
+
+.nexa-card-accent {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 3px;
+  transform: scaleX(0);
+  transform-origin: left;
+  background: linear-gradient(90deg, #0787ff, #35d7ff);
+  transition: transform 300ms ease;
+}
+
+.nexa-card:hover .nexa-card-accent {
+  transform: scaleX(1);
+}
+
+.nexa-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  flex-shrink: 0;
+  border: 1px solid rgba(22, 140, 255, 0.24);
+  border-radius: 1rem;
+  background: rgba(7, 135, 255, 0.12);
+  color: #7fdcff;
+  box-shadow: 0 0 20px rgba(7, 135, 255, 0.08);
+  transition:
+    border-color 300ms ease,
+    background 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.nexa-card:hover .nexa-icon {
+  border-color: rgba(53, 215, 255, 0.38);
+  background: rgba(7, 135, 255, 0.18);
+  box-shadow: 0 0 28px rgba(7, 135, 255, 0.18);
+}
+
+.nexa-card-label {
+  color: #7fcfff;
+}
+
+.nexa-card-title {
+  color: #ffffff;
+}
+
+.nexa-card-text {
+  color: #9eacc0;
+}
+
+.nexa-chip {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(22, 140, 255, 0.18);
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.035);
+  padding: 0.375rem 0.75rem;
+  color: #cbd6e5;
+  transition:
+    border-color 200ms ease,
+    background 200ms ease;
+}
+
+.nexa-card:hover .nexa-chip {
+  border-color: rgba(53, 215, 255, 0.26);
+  background: rgba(7, 135, 255, 0.08);
+}
+
+.nexa-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 135, 255, 0.38),
+    rgba(53, 215, 255, 0.12),
+    transparent
+  );
 }

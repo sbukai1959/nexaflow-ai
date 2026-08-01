@@ -300,25 +300,43 @@ export default function AutomationSolutions({
     <section
       id="automation-solutions"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-slate-50 py-24 sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-[#0b1b30] py-24 text-white sm:py-28 lg:py-32"
     >
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
+      <div className="pointer-events-none absolute inset-0">
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
+        <div className="absolute -left-48 top-24 h-[30rem] w-[30rem] rounded-full bg-[#0787ff]/12 blur-[120px]" />
+        <div className="absolute -right-48 bottom-0 h-[30rem] w-[30rem] rounded-full bg-[#35d7ff]/10 blur-[120px]" />
+        <div className="absolute left-[8%] top-[28%] h-px w-[42%] rotate-[-8deg] bg-gradient-to-r from-transparent via-[#0787ff]/45 to-transparent blur-[1px]" />
+        <div className="absolute right-[4%] top-[62%] h-px w-[44%] rotate-[8deg] bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent blur-[1px]" />
+        <div
+          className="absolute inset-0 opacity-[0.14]"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(41,139,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(41,139,255,.055) 1px, transparent 1px)",
+            backgroundSize: "58px 58px",
+          }}
+        />
+      </div>
 
       <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <div className="inline-flex items-center gap-3 rounded-full border border-[#247cc9]/20 bg-white px-5 py-2 shadow-sm">
-            <span className="h-2 w-2 rounded-full bg-[#ef4036]" />
+          <div className="inline-flex items-center gap-3 rounded-full border border-[#35d7ff]/25 bg-[#0787ff]/10 px-5 py-2 shadow-[0_0_24px_rgba(7,135,255,0.14)] backdrop-blur-xl">
+            <span className="h-2 w-2 rounded-full bg-[#35d7ff] shadow-[0_0_14px_rgba(53,215,255,0.9)]" />
 
-            <span className="text-sm font-semibold tracking-wide text-[#247cc9]">
+            <span className="text-sm font-semibold tracking-wide text-[#8edcff]">
               {text.badge}
             </span>
           </div>
 
-          <h2 className="mt-7 text-4xl font-extrabold tracking-tight text-[#10243a] sm:text-5xl lg:text-6xl">
-            {text.title}
+          <h2 className="mt-7 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            {text.title.split("NexaFlow")[0]}
+            <span className="bg-gradient-to-r from-[#0787ff] via-[#29b6ff] to-[#35d7ff] bg-clip-text text-transparent">
+              NexaFlow
+            </span>
+            {text.title.split("NexaFlow")[1]}
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-600">
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-300">
             {text.description}
           </p>
         </div>
@@ -327,34 +345,35 @@ export default function AutomationSolutions({
           {text.solutions.map((solution, index) => (
             <article
               key={solution.title}
-              className="group relative flex min-h-[360px] flex-col overflow-hidden rounded-[28px] border border-slate-200 bg-white p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[#247cc9]/40 hover:shadow-[0_24px_70px_rgba(16,36,58,0.10)] sm:p-10"
+              className="group relative flex min-h-[360px] flex-col overflow-hidden rounded-[28px] border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-8 shadow-[0_26px_80px_rgba(0,0,0,0.28)] transition-all duration-300 hover:-translate-y-2 hover:border-[#35d7ff]/45 hover:shadow-[0_30px_90px_rgba(7,135,255,0.2)] sm:p-10"
             >
-              <div className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-[#247cc9] transition-transform duration-300 group-hover:scale-x-100" />
+              <div className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-[#0787ff] via-[#29b6ff] to-[#35d7ff] transition-transform duration-300 group-hover:scale-x-100" />
 
-              <div className="flex items-start justify-between gap-6">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-[#247cc9]/15 bg-[#247cc9]/5 text-[#247cc9] transition duration-300 group-hover:border-[#247cc9]/30 group-hover:bg-[#247cc9] group-hover:text-white">
+              <div className="absolute -right-16 -top-16 h-36 w-36 rounded-full bg-[#0787ff]/10 blur-3xl transition duration-300 group-hover:bg-[#0787ff]/18" />
+              <div className="relative flex items-start justify-between gap-6">
+                <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-[#168cff]/28 bg-[#0787ff]/12 text-[#8edcff] shadow-[0_0_24px_rgba(7,135,255,0.12)] transition duration-300 group-hover:border-[#35d7ff]/45 group-hover:bg-[#0787ff]/20 group-hover:shadow-[0_0_34px_rgba(7,135,255,0.24)]">
                   {solution.icon}
                 </div>
 
-                <span className="text-sm font-semibold tracking-[0.18em] text-slate-300">
+                <span className="text-sm font-semibold tracking-[0.18em] text-slate-500 transition group-hover:text-slate-300">
                   {String(index + 1).padStart(2, "0")}
                 </span>
               </div>
 
-              <p className="mt-8 text-xs font-bold uppercase tracking-[0.16em] text-[#247cc9]">
+              <p className="relative mt-8 text-xs font-bold uppercase tracking-[0.16em] text-[#8edcff]">
                 {solution.label}
               </p>
 
-              <h3 className="mt-3 text-2xl font-bold tracking-tight text-[#10243a]">
+              <h3 className="relative mt-3 text-2xl font-bold tracking-tight text-white">
                 {solution.title}
               </h3>
 
-              <p className="mt-4 leading-8 text-slate-600">
+              <p className="relative mt-4 leading-8 text-slate-400">
                 {solution.description}
               </p>
 
               <div className="mt-6">
-                <p className="text-xs font-bold uppercase tracking-[0.14em] text-slate-400">
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-slate-500">
                   {text.cardLabel}
                 </p>
 
@@ -362,7 +381,7 @@ export default function AutomationSolutions({
                   {solution.examples.map((example) => (
                     <span
                       key={example}
-                      className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-slate-600"
+                      className="rounded-full border border-[#168cff]/20 bg-white/[0.035] px-3 py-1.5 text-xs font-semibold text-slate-300 transition duration-200 group-hover:border-[#35d7ff]/30 group-hover:bg-[#0787ff]/10"
                     >
                       {example}
                     </span>
@@ -371,7 +390,7 @@ export default function AutomationSolutions({
               </div>
 
               <div className="mt-auto pt-8">
-                <div className="h-px w-full bg-gradient-to-r from-[#247cc9]/35 via-slate-200 to-transparent" />
+                <div className="h-px w-full bg-gradient-to-r from-[#0787ff]/50 via-[#35d7ff]/20 to-transparent" />
               </div>
             </article>
           ))}

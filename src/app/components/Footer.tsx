@@ -1,6 +1,7 @@
 "use client";
 
 type Language = "he" | "en";
+import WaveLines from "./WaveLines";
 
 type FooterProps = {
   language?: Language;
@@ -140,11 +141,19 @@ export default function Footer({ language = "he" }: FooterProps) {
   return (
     <footer
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-slate-950 text-white"
+      className="relative overflow-hidden border-t border-[#168cff]/15 bg-[#020817] text-white"
     >
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -left-32 top-0 h-80 w-80 rounded-full bg-blue-700/10 blur-3xl" />
-        <div className="absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-cyan-500/10 blur-3xl" />
+        <div className="absolute -left-32 top-0 h-96 w-96 rounded-full bg-[#0787ff]/12 blur-[120px]" />
+        <div className="absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-[#35d7ff]/8 blur-[120px]" />
+        <div
+          className="absolute inset-0 opacity-[0.12]"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(41,139,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(41,139,255,.05) 1px, transparent 1px)",
+            backgroundSize: "58px 58px",
+          }}
+        />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-6 lg:px-8 lg:py-20">
@@ -152,18 +161,19 @@ export default function Footer({ language = "he" }: FooterProps) {
           <div>
             <a
               href="#top"
-              className="inline-flex items-center gap-3"
+              className="group inline-flex items-center gap-3"
               aria-label="NexaFlow"
             >
-              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-blue-600 text-lg font-black shadow-lg shadow-blue-600/20">
-                N
+              <span className="relative flex h-12 w-12 items-center justify-center overflow-hidden rounded-2xl border border-[#35d7ff]/30 bg-gradient-to-br from-[#0b97ff] via-[#0876e8] to-[#0346a3] text-lg font-black shadow-[0_0_30px_rgba(7,135,255,0.22)] transition duration-300 group-hover:shadow-[0_0_42px_rgba(7,135,255,0.38)]">
+                <span className="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent" />
+                <span className="relative">N</span>
               </span>
 
               <span>
-                <span className="block text-xl font-extrabold tracking-tight">
-                  NexaFlow
+                <span className="block text-xl font-extrabold tracking-tight text-white">
+                  Nexa<span className="text-[#159cff]">Flow</span>
                 </span>
-                <span className="block text-xs font-semibold uppercase tracking-[0.16em] text-blue-300">
+                <span className="block text-xs font-semibold uppercase tracking-[0.16em] text-[#8edcff]">
                   Connect. Automate. Grow.
                 </span>
               </span>
@@ -175,7 +185,7 @@ export default function Footer({ language = "he" }: FooterProps) {
 
             <a
               href="#top"
-              className="mt-7 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.05] px-4 py-2.5 text-sm font-bold text-slate-200 transition hover:bg-white/[0.1] hover:text-white"
+              className="mt-7 inline-flex items-center gap-2 rounded-full border border-[#168cff]/25 bg-white/[0.04] px-4 py-2.5 text-sm font-bold text-slate-200 transition hover:border-[#35d7ff]/40 hover:bg-[#0787ff]/10 hover:text-white"
             >
               <ArrowUpIcon />
               {content.backToTop}
@@ -192,7 +202,7 @@ export default function Footer({ language = "he" }: FooterProps) {
                 <a
                   key={link.href}
                   href={link.href}
-                  className="block text-sm text-slate-400 transition hover:text-white"
+                  className="block text-sm text-slate-400 transition hover:text-[#8edcff]"
                 >
                   {link.label}
                 </a>
@@ -224,9 +234,9 @@ export default function Footer({ language = "he" }: FooterProps) {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.05] p-4 transition hover:bg-white/[0.1]"
+                className="group flex items-center gap-3 rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-4 transition hover:border-[#35d7ff]/35 hover:bg-[#0787ff]/10"
               >
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-600/20 text-blue-300">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#168cff]/20 bg-[#0787ff]/12 text-[#8edcff] transition group-hover:shadow-[0_0_20px_rgba(7,135,255,0.22)]">
                   <MessageIcon />
                 </span>
 
@@ -242,9 +252,9 @@ export default function Footer({ language = "he" }: FooterProps) {
 
               <a
                 href={`mailto:${CONTACT_EMAIL}`}
-                className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.05] p-4 transition hover:bg-white/[0.1]"
+                className="group flex items-center gap-3 rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-4 transition hover:border-[#35d7ff]/35 hover:bg-[#0787ff]/10"
               >
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-600/20 text-blue-300">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#168cff]/20 bg-[#0787ff]/12 text-[#8edcff] transition group-hover:shadow-[0_0_20px_rgba(7,135,255,0.22)]">
                   <MailIcon />
                 </span>
 
@@ -261,7 +271,7 @@ export default function Footer({ language = "he" }: FooterProps) {
           </div>
         </div>
 
-        <div className="mt-14 border-t border-white/10 pt-7">
+        <div className="mt-14 border-t border-[#168cff]/15 pt-7">
           <div className="flex flex-col gap-4 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
             <p>
               © {currentYear} NexaFlow. {content.rights}

@@ -128,7 +128,7 @@ function CheckIcon() {
         strokeWidth="1.8"
         strokeLinecap="round"
         strokeLinejoin="round"
-        className="text-blue-700"
+        className="text-[#8edcff]"
       />
     </svg>
   );
@@ -240,39 +240,47 @@ export default function Contact({ language = "he" }: ContactProps) {
   };
 
   const inputClassName =
-    "w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-base text-slate-950 outline-none transition placeholder:text-slate-400 hover:border-slate-300 focus:border-blue-600 focus:bg-white focus:ring-4 focus:ring-blue-100";
+    "w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-base text-white outline-none transition placeholder:text-slate-400 hover:border-slate-300 focus:border-[#35d7ff] focus:bg-[#0a1d36] focus:ring-4 focus:ring-[#168cff]/20";
 
   return (
     <section
       id="contact"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-white py-24 sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-[#04101f] py-24 text-white sm:py-28 lg:py-32"
     >
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
-        <div className="absolute -left-40 top-24 h-96 w-96 rounded-full bg-blue-100/50 blur-3xl" />
-        <div className="absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-slate-100 blur-3xl" />
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
+        <div className="absolute -left-40 top-24 h-96 w-96 rounded-full bg-[#0787ff]/12 blur-[120px]" />
+        <div className="absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#35d7ff]/8 blur-[120px]" />
+        <div
+          className="absolute inset-0 opacity-[0.12]"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(41,139,255,.05) 1px, transparent 1px),linear-gradient(90deg, rgba(41,139,255,.05) 1px, transparent 1px)",
+            backgroundSize: "58px 58px",
+          }}
+        />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-blue-700">
+          <p className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-[#8edcff]">
             {content.eyebrow}
           </p>
 
-          <h2 className="text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
+          <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
             {content.title}
           </h2>
 
-          <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
+          <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
             {content.subtitle}
           </p>
         </div>
 
         <div className="mt-14 grid gap-8 lg:grid-cols-[1.08fr_0.92fr] lg:items-start">
-          <div className="rounded-[30px] border border-slate-200 bg-white p-6 shadow-[0_24px_70px_rgba(15,23,42,0.08)] sm:p-8 lg:p-10">
+          <div className="rounded-[30px] border border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-6 shadow-[0_28px_90px_rgba(0,0,0,.30)] sm:p-8 lg:p-10">
             <div>
-              <h3 className="text-2xl font-extrabold text-slate-950">
+              <h3 className="text-2xl font-extrabold text-white">
                 {content.formTitle}
               </h3>
               <p className="mt-2 text-sm leading-6 text-slate-500">
@@ -368,7 +376,7 @@ export default function Contact({ language = "he" }: ContactProps) {
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="inline-flex min-h-12 items-center justify-center rounded-2xl bg-blue-700 px-7 py-3 text-sm font-extrabold text-white shadow-lg shadow-blue-700/20 transition hover:-translate-y-0.5 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-200 disabled:cursor-not-allowed disabled:opacity-60"
+                  className="inline-flex min-h-12 items-center justify-center rounded-2xl bg-gradient-to-r from-[#0787ff] to-[#0567d8] px-7 py-3 text-sm font-extrabold text-white shadow-[0_18px_50px_rgba(7,135,255,.24)] transition hover:-translate-y-0.5 hover:from-[#159cff] hover:to-[#0787ff] focus:outline-none focus:ring-4 focus:ring-[#168cff]/20 disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {submitting ? content.sending : content.submit}
                 </button>
@@ -437,8 +445,8 @@ export default function Contact({ language = "he" }: ContactProps) {
               </div>
             </div>
 
-            <div className="rounded-[30px] border border-slate-200 bg-slate-50 p-6 sm:p-8">
-              <h3 className="text-xl font-extrabold text-slate-950">
+            <div className="rounded-[30px] border border-[#168cff]/20 bg-gradient-to-br from-[#0a1d36] to-[#07172b] p-6 sm:p-8">
+              <h3 className="text-xl font-extrabold text-white">
                 {content.benefitsTitle}
               </h3>
 
@@ -447,10 +455,10 @@ export default function Contact({ language = "he" }: ContactProps) {
                   <div key={benefit.title} className="flex items-start gap-3">
                     <CheckIcon />
                     <div>
-                      <p className="text-sm font-extrabold text-slate-950">
+                      <p className="text-sm font-extrabold text-white">
                         {benefit.title}
                       </p>
-                      <p className="mt-1 text-sm leading-6 text-slate-600">
+                      <p className="mt-1 text-sm leading-6 text-slate-300">
                         {benefit.text}
                       </p>
                     </div>

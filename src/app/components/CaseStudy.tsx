@@ -185,36 +185,44 @@ export default function CaseStudy({ language }: CaseStudyProps) {
     <section
       id="case-study"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-slate-50 py-28 sm:py-32"
+      className="relative overflow-hidden bg-[#061225] py-28 text-white sm:py-32"
     >
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
-        <div className="absolute -left-36 top-40 h-80 w-80 rounded-full bg-[#247cc9]/5 blur-3xl" />
-        <div className="absolute -right-36 bottom-20 h-80 w-80 rounded-full bg-[#10243a]/5 blur-3xl" />
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
+        <div className="absolute -left-40 top-28 h-[30rem] w-[30rem] rounded-full bg-[#0787ff]/12 blur-[120px]" />
+        <div className="absolute -right-40 bottom-10 h-[30rem] w-[30rem] rounded-full bg-[#35d7ff]/8 blur-[120px]" />
+        <div
+          className="absolute inset-0 opacity-[0.12]"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(41,139,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(41,139,255,.05) 1px, transparent 1px)",
+            backgroundSize: "58px 58px",
+          }}
+        />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <div className="inline-flex items-center gap-3 rounded-full border border-[#247cc9]/20 bg-white px-5 py-2 shadow-sm">
-            <span className="h-2 w-2 rounded-full bg-[#ef4036]" />
-            <span className="text-sm font-semibold tracking-wide text-[#247cc9]">
+          <div className="inline-flex items-center gap-3 rounded-full border border-[#35d7ff]/25 bg-[#0787ff]/10 px-5 py-2 shadow-[0_0_24px_rgba(7,135,255,0.14)] backdrop-blur-xl">
+            <span className="h-2 w-2 rounded-full bg-[#35d7ff] shadow-[0_0_14px_rgba(53,215,255,0.9)]" />
+            <span className="text-sm font-semibold tracking-wide text-[#8edcff]">
               {text.badge}
             </span>
           </div>
 
-          <h2 className="mt-7 text-4xl font-extrabold tracking-tight text-[#10243a] sm:text-5xl lg:text-6xl">
+          <h2 className="mt-7 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
             {text.title}
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-600">
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-300">
             {text.description}
           </p>
         </div>
 
         <div className="mt-20 grid gap-8 lg:grid-cols-[0.88fr_1.12fr] lg:items-stretch">
-          <div className="rounded-[30px] border border-slate-200 bg-white p-8 shadow-[0_20px_70px_rgba(16,36,58,0.06)] sm:p-10">
+          <div className="relative overflow-hidden rounded-[30px] border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/96 via-[#091a31]/96 to-[#061225]/96 p-8 shadow-[0_28px_90px_rgba(0,0,0,0.3)] sm:p-10">
             <div className="flex items-start gap-5">
-              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-[#10243a] text-white">
+              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-[#35d7ff]/25 bg-[#0787ff]/14 text-[#8edcff] shadow-[0_0_28px_rgba(7,135,255,0.16)]">
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -229,26 +237,26 @@ export default function CaseStudy({ language }: CaseStudyProps) {
               </div>
 
               <div>
-                <p className="text-sm font-bold uppercase tracking-[0.15em] text-[#247cc9]">
+                <p className="text-sm font-bold uppercase tracking-[0.15em] text-[#8edcff]">
                   Industrial Operations
                 </p>
 
-                <h3 className="mt-2 text-3xl font-extrabold tracking-tight text-[#10243a]">
+                <h3 className="mt-2 text-3xl font-extrabold tracking-tight text-white">
                   {text.company}
                 </h3>
 
-                <p className="mt-3 leading-7 text-slate-600">
+                <p className="mt-3 leading-7 text-slate-400">
                   {text.companyDescription}
                 </p>
               </div>
             </div>
 
-            <div className="mt-6 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-4">
+            <div className="mt-6 rounded-2xl border border-amber-300/20 bg-amber-300/10 px-4 py-4">
               <div className="flex items-start gap-3">
-                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-amber-100 text-xs font-bold text-amber-700">
+                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-amber-300/15 text-xs font-bold text-amber-200">
                   i
                 </span>
-                <p className="text-sm leading-6 text-amber-900">
+                <p className="text-sm leading-6 text-amber-100/90">
                   {text.confidentiality}
                 </p>
               </div>
@@ -258,7 +266,7 @@ export default function CaseStudy({ language }: CaseStudyProps) {
               {text.processAreas.map((area) => (
                 <span
                   key={area.name}
-                  className="rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-semibold text-slate-600"
+                  className="rounded-full border border-[#168cff]/20 bg-white/[0.035] px-4 py-2 text-sm font-semibold text-slate-300 transition hover:border-[#35d7ff]/30 hover:bg-[#0787ff]/10"
                 >
                   {area.name}
                 </span>
@@ -270,23 +278,23 @@ export default function CaseStudy({ language }: CaseStudyProps) {
                 const styles =
                   section.tone === "red"
                     ? {
-                        icon: "bg-red-50 text-red-600",
-                        border: "border-red-100",
+                        icon: "bg-red-400/10 text-red-300",
+                        border: "border-red-400/15",
                       }
                     : section.tone === "blue"
                       ? {
-                          icon: "bg-[#247cc9]/10 text-[#247cc9]",
-                          border: "border-[#247cc9]/15",
+                          icon: "bg-[#0787ff]/12 text-[#8edcff]",
+                          border: "border-[#168cff]/20",
                         }
                       : {
-                          icon: "bg-emerald-50 text-emerald-600",
-                          border: "border-emerald-100",
+                          icon: "bg-emerald-400/10 text-emerald-300",
+                          border: "border-emerald-400/15",
                         };
 
                 return (
                   <div
                     key={section.title}
-                    className={`rounded-2xl border ${styles.border} bg-white p-5`}
+                    className={`rounded-2xl border ${styles.border} bg-white/[0.025] p-5 backdrop-blur-xl`}
                   >
                     <div className="flex items-center gap-3">
                       <span
@@ -334,12 +342,12 @@ export default function CaseStudy({ language }: CaseStudyProps) {
                         )}
                       </span>
 
-                      <h4 className="text-xl font-bold text-[#10243a]">
+                      <h4 className="text-xl font-bold text-white">
                         {section.title}
                       </h4>
                     </div>
 
-                    <p className="mt-4 leading-8 text-slate-600">
+                    <p className="mt-4 leading-8 text-slate-400">
                       {section.body}
                     </p>
                   </div>
@@ -351,7 +359,7 @@ export default function CaseStudy({ language }: CaseStudyProps) {
               href="https://wa.me/972544777277"
               target="_blank"
               rel="noreferrer"
-              className="mt-10 inline-flex items-center gap-3 rounded-full bg-[#247cc9] px-6 py-3.5 text-sm font-bold text-white !text-white shadow-[0_12px_35px_rgba(36,124,201,0.2)] transition hover:-translate-y-0.5 hover:bg-[#1d67aa]"
+              className="mt-10 inline-flex items-center gap-3 rounded-full bg-gradient-to-r from-[#0787ff] to-[#0567d8] px-6 py-3.5 text-sm font-bold !text-white shadow-[0_18px_50px_rgba(7,135,255,0.24)] transition hover:-translate-y-0.5 hover:from-[#159cff] hover:to-[#0787ff]"
             >
               <span>{text.cta}</span>
               <svg
@@ -367,17 +375,17 @@ export default function CaseStudy({ language }: CaseStudyProps) {
             </a>
           </div>
 
-          <div className="overflow-hidden rounded-[30px] border border-slate-200 bg-white p-4 shadow-[0_20px_70px_rgba(16,36,58,0.06)] sm:p-5">
-            <div className="overflow-hidden rounded-[24px] border border-slate-200 bg-white">
-              <div className="flex items-center justify-between border-b border-slate-200 bg-white px-5 py-4 sm:px-6">
+          <div className="overflow-hidden rounded-[30px] border border-[#168cff]/22 bg-gradient-to-br from-[#0a1d36] to-[#061225] p-4 shadow-[0_30px_100px_rgba(0,0,0,0.34)] sm:p-5">
+            <div className="overflow-hidden rounded-[24px] border border-[#168cff]/18 bg-[#07172b]">
+              <div className="flex items-center justify-between border-b border-[#168cff]/18 bg-white/[0.025] px-5 py-4 sm:px-6">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#247cc9]">
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#8edcff]">
                     {text.dashboardLabel}
                   </p>
-                  <h3 className="mt-1 text-lg font-extrabold text-[#10243a] sm:text-xl">
+                  <h3 className="mt-1 text-lg font-extrabold text-white sm:text-xl">
                     {text.dashboardTitle}
                   </h3>
-                  <p className="mt-1 text-xs text-slate-400">
+                  <p className="mt-1 text-xs text-slate-500">
                     {text.dashboardSubtitle}
                   </p>
                 </div>
@@ -390,7 +398,7 @@ export default function CaseStudy({ language }: CaseStudyProps) {
                 </div>
               </div>
 
-              <div className="bg-[#f7f9fc] p-4 sm:p-6">
+              <div className="bg-[#061225] p-4 sm:p-6">
                 <div className="grid grid-cols-2 gap-3 xl:grid-cols-4">
                   {[
                     { label: text.activeProjects, value: "18", change: "+3" },
@@ -400,17 +408,17 @@ export default function CaseStudy({ language }: CaseStudyProps) {
                   ].map((item) => (
                     <div
                       key={item.label}
-                      className="rounded-2xl border border-slate-200 bg-white p-4"
+                      className="rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-4"
                     >
-                      <p className="text-xs font-medium text-slate-500">
+                      <p className="text-xs font-medium text-slate-400">
                         {item.label}
                       </p>
 
                       <div className="mt-3 flex items-end justify-between gap-3">
-                        <span className="text-2xl font-extrabold text-[#10243a]">
+                        <span className="text-2xl font-extrabold text-white">
                           {item.value}
                         </span>
-                        <span className="rounded-full bg-[#247cc9]/10 px-2 py-1 text-[10px] font-bold text-[#247cc9]">
+                        <span className="rounded-full border border-[#168cff]/20 bg-[#0787ff]/12 px-2 py-1 text-[10px] font-bold text-[#8edcff]">
                           {item.change}
                         </span>
                       </div>
@@ -419,9 +427,9 @@ export default function CaseStudy({ language }: CaseStudyProps) {
                 </div>
 
                 <div className="mt-4 grid gap-4 xl:grid-cols-[1.15fr_0.85fr]">
-                  <div className="rounded-2xl border border-slate-200 bg-white p-5">
+                  <div className="rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-5">
                     <div className="flex items-center justify-between">
-                      <h4 className="font-bold text-[#10243a]">
+                      <h4 className="font-bold text-white">
                         {text.projectProgress}
                       </h4>
                       <span className="text-xs font-medium text-slate-400">
@@ -434,22 +442,22 @@ export default function CaseStudy({ language }: CaseStudyProps) {
                         <div key={project.name}>
                           <div className="flex items-center justify-between gap-4">
                             <div>
-                              <p className="text-sm font-bold text-[#10243a]">
+                              <p className="text-sm font-bold text-white">
                                 {project.name}
                               </p>
-                              <p className="mt-1 text-xs text-slate-400">
+                              <p className="mt-1 text-xs text-slate-500">
                                 {project.status}
                               </p>
                             </div>
 
-                            <span className="text-sm font-extrabold text-[#247cc9]">
+                            <span className="text-sm font-extrabold text-[#8edcff]">
                               {project.progress}%
                             </span>
                           </div>
 
-                          <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-100">
+                          <div className="mt-3 h-2 overflow-hidden rounded-full bg-white/10">
                             <div
-                              className="h-full rounded-full bg-[#247cc9]"
+                              className="h-full rounded-full bg-gradient-to-r from-[#0787ff] to-[#35d7ff]"
                               style={{ width: `${project.progress}%` }}
                             />
                           </div>
@@ -458,8 +466,8 @@ export default function CaseStudy({ language }: CaseStudyProps) {
                     </div>
                   </div>
 
-                  <div className="rounded-2xl border border-slate-200 bg-white p-5">
-                    <h4 className="font-bold text-[#10243a]">
+                  <div className="rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-5">
+                    <h4 className="font-bold text-white">
                       {text.automationActivity}
                     </h4>
 
@@ -470,10 +478,10 @@ export default function CaseStudy({ language }: CaseStudyProps) {
                           className="relative flex gap-4"
                         >
                           {index < text.activity.length - 1 && (
-                            <span className="absolute start-[15px] top-8 h-[calc(100%+8px)] w-px bg-slate-200" />
+                            <span className="absolute start-[15px] top-8 h-[calc(100%+8px)] w-px bg-[#168cff]/20" />
                           )}
 
-                          <span className="relative z-10 mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-4 border-white bg-[#247cc9]">
+                          <span className="relative z-10 mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-4 border-[#07172b] bg-gradient-to-br from-[#0787ff] to-[#35d7ff] shadow-[0_0_18px_rgba(7,135,255,0.35)]">
                             <svg
                               viewBox="0 0 20 20"
                               fill="none"
@@ -487,10 +495,10 @@ export default function CaseStudy({ language }: CaseStudyProps) {
                           </span>
 
                           <div>
-                            <p className="text-sm font-bold text-[#10243a]">
+                            <p className="text-sm font-bold text-white">
                               {activity.title}
                             </p>
-                            <p className="mt-1 text-xs leading-5 text-slate-500">
+                            <p className="mt-1 text-xs leading-5 text-slate-400">
                               {activity.detail}
                             </p>
                             <p className="mt-2 text-[11px] font-medium text-slate-400">
@@ -507,12 +515,12 @@ export default function CaseStudy({ language }: CaseStudyProps) {
                   {text.metrics.map((metric) => (
                     <div
                       key={metric.label}
-                      className="rounded-2xl border border-slate-200 bg-white px-4 py-5 text-center"
+                      className="rounded-2xl border border-[#168cff]/18 bg-white/[0.035] px-4 py-5 text-center"
                     >
-                      <p className="text-lg font-extrabold text-[#10243a]">
+                      <p className="text-lg font-extrabold text-white">
                         {metric.value}
                       </p>
-                      <p className="mt-1 text-xs leading-5 text-slate-500">
+                      <p className="mt-1 text-xs leading-5 text-slate-400">
                         {metric.label}
                       </p>
                     </div>

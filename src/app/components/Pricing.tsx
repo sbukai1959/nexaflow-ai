@@ -196,7 +196,7 @@ function CheckIcon() {
         strokeWidth="1.8"
         strokeLinecap="round"
         strokeLinejoin="round"
-        className="text-blue-700"
+        className="text-[#8edcff]"
       />
     </svg>
   );
@@ -248,33 +248,33 @@ export default function Pricing({ language = "he" }: PricingProps) {
     <section
       id="pricing"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-white py-24 sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-[#04101f] py-24 text-white sm:py-28 lg:py-32"
     >
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
-        <div className="absolute -left-40 top-20 h-96 w-96 rounded-full bg-blue-100/50 blur-3xl" />
-        <div className="absolute -right-40 bottom-10 h-96 w-96 rounded-full bg-slate-100 blur-3xl" />
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
+        <div className="absolute -left-40 top-20 h-96 w-96 rounded-full bg-[#0787ff]/12 blur-[120px]" />
+        <div className="absolute -right-40 bottom-10 h-96 w-96 rounded-full bg-[#35d7ff]/8 blur-[120px]" />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-blue-700">
+          <p className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-[#8edcff]">
             {content.eyebrow}
           </p>
 
-          <h2 className="text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
+          <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
             {content.title}
           </h2>
 
-          <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
+          <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
             {content.subtitle}
           </p>
         </div>
 
-        <div className="mx-auto mt-10 max-w-5xl rounded-3xl border border-blue-200 bg-blue-50/70 px-5 py-5 shadow-sm sm:px-7">
+        <div className="mx-auto mt-10 max-w-5xl rounded-3xl border border-[#168cff]/20 bg-[#0787ff]/10 px-5 py-5 shadow-sm sm:px-7">
           <div className="flex flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-start">
-            <div className="flex items-center gap-3 text-blue-800">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white shadow-sm">
+            <div className="flex items-center gap-3 text-[#d8f5ff]">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#0a1d36] border border-[#168cff]/20">
                 <SparkIcon />
               </div>
 
@@ -282,13 +282,13 @@ export default function Pricing({ language = "he" }: PricingProps) {
                 <p className="text-base font-extrabold sm:text-lg">
                   {content.offerTitle}
                 </p>
-                <p className="mt-1 text-sm font-medium text-blue-800/75 sm:text-base">
+                <p className="mt-1 text-sm font-medium text-[#d8f5ff]/75 sm:text-base">
                   {content.offerText}
                 </p>
               </div>
             </div>
 
-            <span className="rounded-full border border-blue-200 bg-white px-4 py-2 text-sm font-bold text-blue-700">
+            <span className="rounded-full border border-[#168cff]/20 bg-[#0787ff]/10 px-4 py-2 text-sm font-bold text-[#8edcff]">
               {content.offerNote}
             </span>
           </div>
@@ -298,50 +298,50 @@ export default function Pricing({ language = "he" }: PricingProps) {
           {content.plans.map((plan) => (
             <article
               key={plan.name}
-              className={`group relative flex h-full flex-col rounded-[28px] border bg-white p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8 ${
+              className={`group relative flex h-full flex-col rounded-[28px] border bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8 ${
                 plan.highlighted
-                  ? "border-blue-600 shadow-xl ring-1 ring-blue-600"
-                  : "border-slate-200 shadow-sm"
+                  ? "border-[#35d7ff]/40 shadow-[0_0_50px_rgba(7,135,255,.18)] ring-1 ring-[#35d7ff]/40"
+                  : "border-[#168cff]/20 shadow-[0_20px_60px_rgba(0,0,0,.25)]"
               }`}
             >
               {plan.badge && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-blue-700 px-4 py-2 text-xs font-extrabold tracking-wide text-white shadow-lg">
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-gradient-to-r from-[#0787ff] to-[#35d7ff] px-4 py-2 text-xs font-extrabold tracking-wide text-white shadow-lg">
                   {plan.badge}
                 </div>
               )}
 
               <div className={plan.badge ? "pt-3" : ""}>
-                <h3 className="text-2xl font-extrabold text-slate-950">
+                <h3 className="text-2xl font-extrabold text-white">
                   {plan.name}
                 </h3>
 
-                <p className="mt-3 min-h-[72px] text-sm leading-6 text-slate-600">
+                <p className="mt-3 min-h-[72px] text-sm leading-6 text-slate-300">
                   {plan.description}
                 </p>
               </div>
 
-              <div className="mt-7 space-y-5 border-y border-slate-100 py-6">
+              <div className="mt-7 space-y-5 border-y border-[#168cff]/15 py-6">
                 <div>
-                  <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-blue-700">
+                  <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#8edcff]">
                     {content.suitableForLabel}
                   </p>
-                  <p className="mt-2 text-sm leading-6 text-slate-700">
+                  <p className="mt-2 text-sm leading-6 text-slate-300">
                     {plan.suitableFor}
                   </p>
                 </div>
 
                 <div>
-                  <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-blue-700">
+                  <p className="text-xs font-extrabold uppercase tracking-[0.14em] text-[#8edcff]">
                     {content.outcomeLabel}
                   </p>
-                  <p className="mt-2 text-sm font-semibold leading-6 text-slate-900">
+                  <p className="mt-2 text-sm font-semibold leading-6 text-white">
                     {plan.outcome}
                   </p>
                 </div>
               </div>
 
               <div className="mt-7">
-                <p className="text-sm font-extrabold text-slate-950">
+                <p className="text-sm font-extrabold text-white">
                   {content.includesLabel}
                 </p>
 
@@ -349,7 +349,7 @@ export default function Pricing({ language = "he" }: PricingProps) {
                   {plan.features.map((feature) => (
                     <li
                       key={feature}
-                      className="flex items-start gap-3 text-sm leading-6 text-slate-700"
+                      className="flex items-start gap-3 text-sm leading-6 text-slate-300"
                     >
                       <CheckIcon />
                       <span>{feature}</span>
@@ -365,13 +365,11 @@ export default function Pricing({ language = "he" }: PricingProps) {
                 }}
                 className={`mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl px-5 py-3 text-sm font-extrabold transition focus:outline-none focus:ring-4 ${
                   plan.highlighted
-                    ? "bg-blue-700 text-white shadow-lg shadow-blue-700/20 hover:bg-blue-800 focus:ring-blue-200"
-                    : "border border-slate-300 bg-white text-slate-950 hover:border-blue-700 hover:text-blue-700 focus:ring-slate-200"
+                    ? "bg-gradient-to-r from-[#0787ff] to-[#35d7ff] text-white shadow-lg shadow-blue-700/20 hover:bg-blue-800 focus:ring-blue-200"
+                    : "border border-[#168cff]/30 bg-[#0a1d36] text-white shadow-[0_12px_35px_rgba(0,0,0,0.18)] hover:-translate-y-0.5 hover:border-[#35d7ff]/50 hover:bg-[#0d2949] focus:ring-[#168cff]/20"
                 }`}
               >
-                <span className={plan.highlighted ? "text-white" : ""}>
-                  {plan.buttonLabel}
-                </span>
+                <span className="text-white">{plan.buttonLabel}</span>
                 <ArrowIcon isHebrew={isHebrew} />
               </a>
             </article>
@@ -382,7 +380,7 @@ export default function Pricing({ language = "he" }: PricingProps) {
           {content.benefits.map((benefit) => (
             <div
               key={benefit}
-              className="flex items-center justify-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-center text-sm font-semibold text-slate-700"
+              className="flex items-center justify-center gap-3 rounded-2xl border border-[#168cff]/18 bg-white/[0.035] px-4 py-4 text-center text-sm font-semibold text-slate-300"
             >
               <CheckIcon />
               <span>{benefit}</span>
@@ -390,8 +388,8 @@ export default function Pricing({ language = "he" }: PricingProps) {
           ))}
         </div>
 
-        <div className="mx-auto mt-8 max-w-4xl rounded-2xl border border-slate-200 bg-white px-5 py-5 text-center shadow-sm sm:px-7">
-          <p className="text-sm leading-7 text-slate-600">
+        <div className="mx-auto mt-8 max-w-4xl rounded-2xl border border-[#168cff]/18 bg-gradient-to-r from-[#0a1d36] to-[#07172b] px-5 py-5 text-center shadow-sm sm:px-7">
+          <p className="text-sm leading-7 text-slate-300">
             {content.disclaimer}
           </p>
         </div>

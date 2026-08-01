@@ -64,20 +64,23 @@ export default function Hero(props: HeroProps) {
   const content = heroCopy[language];
 
   return (
-    <section className="relative overflow-hidden bg-white pt-20">
+    <section className="relative overflow-hidden bg-[#020817] pt-20 text-white">
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute left-[-10rem] top-[-8rem] h-[30rem] w-[30rem] rounded-full bg-[#247cc9]/8 blur-[120px]" />
-        <div className="absolute right-[-8rem] top-[8rem] h-[28rem] w-[28rem] rounded-full bg-[#55a3df]/10 blur-[120px]" />
-        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#f5f7fa] to-transparent" />
+        <div className="absolute left-[-12rem] top-[-10rem] h-[34rem] w-[34rem] rounded-full bg-[#0787ff]/15 blur-[120px]" />
+        <div className="absolute right-[-10rem] top-[6rem] h-[32rem] w-[32rem] rounded-full bg-[#35d7ff]/10 blur-[130px]" />
+        <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#04101f] to-transparent" />
 
         <div
-          className="absolute inset-0 opacity-[0.025]"
+          className="absolute inset-0 opacity-[0.16]"
           style={{
             backgroundImage:
-              "linear-gradient(rgba(16,36,58,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(16,36,58,.18) 1px, transparent 1px)",
+              "linear-gradient(rgba(41,139,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(41,139,255,.08) 1px, transparent 1px)",
             backgroundSize: "64px 64px",
           }}
         />
+
+        <div className="absolute left-[8%] top-[34%] h-px w-[38%] rotate-[-10deg] bg-gradient-to-r from-transparent via-[#0787ff]/50 to-transparent blur-[1px]" />
+        <div className="absolute right-[4%] top-[58%] h-px w-[42%] rotate-[8deg] bg-gradient-to-r from-transparent via-[#35d7ff]/40 to-transparent blur-[1px]" />
       </div>
 
       <div
@@ -86,26 +89,28 @@ export default function Hero(props: HeroProps) {
         }`}
       >
         <div>
-          <div className="inline-flex items-center gap-3 rounded-full border border-[#247cc9]/20 bg-[#247cc9]/8 px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#247cc9]">
+          <div className="inline-flex items-center gap-3 rounded-full border border-[#0787ff]/35 bg-[#0787ff]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#7fcfff] shadow-[0_0_24px_rgba(7,135,255,0.12)]">
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#247cc9] opacity-40" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-[#247cc9]" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#35d7ff] opacity-40" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-[#35d7ff]" />
             </span>
 
             {content.badge}
           </div>
 
-          <h1 className="mt-7 max-w-4xl text-5xl font-extrabold leading-[1.05] tracking-[-0.035em] text-[#10243a] sm:text-6xl lg:text-7xl">
+          <h1 className="mt-7 max-w-4xl text-5xl font-extrabold leading-[1.05] tracking-[-0.035em] text-white sm:text-6xl lg:text-7xl">
             <span className="block">{content.title1}</span>
-            <span className="mt-2 block text-[#247cc9]">{content.title2}</span>
+            <span className="mt-2 block bg-gradient-to-r from-[#0787ff] via-[#27b5ff] to-[#35d7ff] bg-clip-text text-transparent">
+              {content.title2}
+            </span>
           </h1>
 
-          <p className="mt-7 max-w-2xl text-lg font-normal leading-8 text-slate-600 sm:text-xl">
+          <p className="mt-7 max-w-2xl text-lg font-normal leading-8 text-slate-300 sm:text-xl">
             {content.description}
           </p>
 
-          <div className="mt-5 flex max-w-2xl items-start gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-sm font-medium leading-6 text-slate-700 sm:text-base">
-            <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#e8f3fb] text-sm font-bold text-[#247cc9]">
+          <div className="mt-5 flex max-w-2xl items-start gap-3 rounded-2xl border border-[#168cff]/20 bg-white/[0.035] px-4 py-4 text-sm font-medium leading-6 text-slate-300 backdrop-blur-xl sm:text-base">
+            <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-[#35d7ff]/25 bg-[#0787ff]/15 text-sm font-bold text-[#7fdcff]">
               ✓
             </span>
             <span>{content.audience}</span>
@@ -116,46 +121,47 @@ export default function Hero(props: HeroProps) {
               href="https://wa.me/972544777277"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center justify-center rounded-full bg-[#247cc9] px-8 py-4 font-bold text-white !text-white shadow-[0_15px_40px_rgba(36,124,201,0.2)] transition duration-300 hover:-translate-y-1 hover:bg-[#1f6fb5]"
+              className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-[#0787ff] to-[#0567d8] px-8 py-4 font-bold !text-white shadow-[0_18px_50px_rgba(7,135,255,0.24)] transition duration-300 hover:-translate-y-1 hover:from-[#159cff] hover:to-[#0787ff] hover:shadow-[0_20px_60px_rgba(7,135,255,0.34)]"
             >
               {content.primary}
             </a>
 
             <a
               href="#services"
-              className="inline-flex items-center justify-center gap-3 rounded-full border border-slate-300 bg-white px-8 py-4 font-semibold text-[#10243a] shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#247cc9]/40 hover:bg-[#f7f9fc]"
+              className="inline-flex items-center justify-center gap-3 rounded-full border border-[#168cff]/35 bg-white/[0.035] px-8 py-4 font-semibold !text-white shadow-sm backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-[#35d7ff]/60 hover:bg-[#0b1f3a]"
             >
-              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#e8f3fb] text-xs text-[#247cc9]">
+              <span className="flex h-7 w-7 items-center justify-center rounded-full border border-[#168cff]/25 bg-[#0787ff]/15 text-xs !text-white">
                 ↓
               </span>
-              {content.secondary}
+
+              <span className="!text-white">{content.secondary}</span>
             </a>
           </div>
 
-          <div className="mt-12 grid max-w-2xl grid-cols-3 gap-4 border-t border-slate-200 pt-7">
+          <div className="mt-12 grid max-w-2xl grid-cols-3 gap-4 border-t border-[#168cff]/15 pt-7">
             <div>
-              <div className="text-2xl font-extrabold text-[#10243a] sm:text-3xl">
+              <div className="text-2xl font-extrabold text-white sm:text-3xl">
                 24/7
               </div>
-              <div className="mt-1 text-xs leading-5 text-slate-500 sm:text-sm">
+              <div className="mt-1 text-xs leading-5 text-slate-400 sm:text-sm">
                 {stats.operations}
               </div>
             </div>
 
             <div>
-              <div className="text-2xl font-extrabold text-[#10243a] sm:text-3xl">
+              <div className="text-2xl font-extrabold text-white sm:text-3xl">
                 AI
               </div>
-              <div className="mt-1 text-xs leading-5 text-slate-500 sm:text-sm">
+              <div className="mt-1 text-xs leading-5 text-slate-400 sm:text-sm">
                 {stats.decisions}
               </div>
             </div>
 
             <div>
-              <div className="text-2xl font-extrabold text-[#10243a] sm:text-3xl">
+              <div className="text-2xl font-extrabold text-white sm:text-3xl">
                 360°
               </div>
-              <div className="mt-1 text-xs leading-5 text-slate-500 sm:text-sm">
+              <div className="mt-1 text-xs leading-5 text-slate-400 sm:text-sm">
                 {stats.visibility}
               </div>
             </div>
@@ -163,82 +169,84 @@ export default function Hero(props: HeroProps) {
         </div>
 
         <div id="demo" className="relative">
-          <div className="absolute -inset-8 rounded-[3rem] bg-[#247cc9]/8 blur-3xl" />
+          <div className="absolute -inset-8 rounded-[3rem] bg-[#0787ff]/12 blur-3xl" />
 
-          <div className="relative overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-5 shadow-[0_28px_80px_rgba(16,36,58,0.12)] sm:p-7">
-            <div className="flex items-center justify-between border-b border-slate-200 pb-5">
+          <div className="relative overflow-hidden rounded-[2rem] border border-[#168cff]/20 bg-[#061225]/92 p-5 shadow-[0_32px_100px_rgba(0,0,0,0.42)] backdrop-blur-2xl sm:p-7">
+            <div className="absolute inset-0 bg-gradient-to-br from-white/[0.025] to-transparent" />
+
+            <div className="relative flex items-center justify-between border-b border-[#168cff]/15 pb-5">
               <div>
-                <div className="font-bold text-[#10243a]">{workflow.title}</div>
-                <div className="mt-1 text-xs text-slate-500">
+                <div className="font-bold text-white">{workflow.title}</div>
+                <div className="mt-1 text-xs text-slate-400">
                   {workflow.subtitle}
                 </div>
               </div>
 
-              <div className="flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-700">
-                <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-500" />
+              <div className="flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1.5 text-xs font-semibold text-emerald-300">
+                <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
                 {workflow.online}
               </div>
             </div>
 
-            <div className="mt-6 space-y-3">
+            <div className="relative mt-6 space-y-3">
               {steps.map((step, index) => (
                 <div
                   key={step.title}
-                  className="group relative flex items-center gap-4 rounded-2xl border border-slate-200 bg-[#f7f9fc] p-4 transition duration-300 hover:-translate-y-0.5 hover:border-[#247cc9]/30 hover:bg-white hover:shadow-md"
+                  className="group relative flex items-center gap-4 rounded-2xl border border-[#168cff]/14 bg-white/[0.035] p-4 transition duration-300 hover:-translate-y-0.5 hover:border-[#35d7ff]/30 hover:bg-[#0a1a31] hover:shadow-[0_14px_40px_rgba(0,0,0,0.18)]"
                 >
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#247cc9]/20 bg-[#e8f3fb] font-extrabold text-[#247cc9]">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#168cff]/20 bg-[#0787ff]/12 font-extrabold text-[#7fdcff]">
                     {step.icon}
                   </div>
 
                   <div className="min-w-0 flex-1">
-                    <div className="font-bold text-[#10243a]">{step.title}</div>
-                    <div className="mt-1 text-sm text-slate-500">
+                    <div className="font-bold text-white">{step.title}</div>
+                    <div className="mt-1 text-sm text-slate-400">
                       {step.description}
                     </div>
                   </div>
 
-                  <div className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
+                  <div className="rounded-full border border-emerald-400/15 bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-300">
                     {step.status}
                   </div>
 
                   {index < steps.length - 1 && (
-                    <div className="absolute bottom-[-13px] start-[37px] h-3 w-px bg-gradient-to-b from-[#247cc9]/40 to-transparent" />
+                    <div className="absolute bottom-[-13px] start-[37px] h-3 w-px bg-gradient-to-b from-[#35d7ff]/35 to-transparent" />
                   )}
                 </div>
               ))}
             </div>
 
-            <div className="mt-6 rounded-2xl border border-[#247cc9]/20 bg-[#e8f3fb] p-4">
+            <div className="relative mt-6 rounded-2xl border border-[#168cff]/20 bg-[#0787ff]/10 p-4">
               <div className="flex items-center justify-between text-sm">
-                <span className="text-slate-600">{workflow.completed}</span>
-                <span className="font-bold text-[#247cc9]">
+                <span className="text-slate-300">{workflow.completed}</span>
+                <span className="font-bold text-[#7fdcff]">
                   {workflow.seconds}
                 </span>
               </div>
 
-              <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-white">
-                <div className="h-full w-full animate-pulse rounded-full bg-[#247cc9]" />
+              <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-white/10">
+                <div className="h-full w-full animate-pulse rounded-full bg-gradient-to-r from-[#0787ff] to-[#35d7ff]" />
               </div>
             </div>
 
-            <div className="mt-5 grid grid-cols-3 gap-3">
-              <div className="rounded-xl border border-slate-200 bg-white p-3 text-center shadow-sm">
-                <div className="text-lg font-extrabold text-[#247cc9]">28</div>
-                <div className="mt-1 text-[11px] text-slate-500">
+            <div className="relative mt-5 grid grid-cols-3 gap-3">
+              <div className="rounded-xl border border-[#168cff]/14 bg-white/[0.035] p-3 text-center">
+                <div className="text-lg font-extrabold text-[#7fdcff]">28</div>
+                <div className="mt-1 text-[11px] text-slate-400">
                   {workflow.leads}
                 </div>
               </div>
 
-              <div className="rounded-xl border border-slate-200 bg-white p-3 text-center shadow-sm">
-                <div className="text-lg font-extrabold text-[#247cc9]">97%</div>
-                <div className="mt-1 text-[11px] text-slate-500">
+              <div className="rounded-xl border border-[#168cff]/14 bg-white/[0.035] p-3 text-center">
+                <div className="text-lg font-extrabold text-[#7fdcff]">97%</div>
+                <div className="mt-1 text-[11px] text-slate-400">
                   {workflow.success}
                 </div>
               </div>
 
-              <div className="rounded-xl border border-slate-200 bg-white p-3 text-center shadow-sm">
-                <div className="text-lg font-extrabold text-[#247cc9]">42h</div>
-                <div className="mt-1 text-[11px] text-slate-500">
+              <div className="rounded-xl border border-[#168cff]/14 bg-white/[0.035] p-3 text-center">
+                <div className="text-lg font-extrabold text-[#7fdcff]">42h</div>
+                <div className="mt-1 text-[11px] text-slate-400">
                   {workflow.saved}
                 </div>
               </div>

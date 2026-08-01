@@ -191,7 +191,7 @@ export function ROICalculator({
         : copy.high;
 
   const inputClassName =
-    "w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-4 text-base font-semibold text-[#10243a] outline-none transition duration-200 placeholder:text-slate-400 hover:border-slate-300 focus:border-[#247cc9] focus:bg-white focus:ring-4 focus:ring-[#247cc9]/10";
+    "w-full rounded-2xl border border-[#168cff]/20 bg-white/[0.035] px-4 py-4 text-base font-semibold text-white outline-none transition duration-200 placeholder:text-slate-500 hover:border-[#35d7ff]/30 focus:border-[#35d7ff]/55 focus:bg-[#0a1d36] focus:ring-4 focus:ring-[#0787ff]/12";
 
   const updateNumber =
     (
@@ -214,36 +214,44 @@ export function ROICalculator({
     <section
       id="roi"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-slate-50 py-24 sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-[#05111f] py-24 text-white sm:py-28 lg:py-32"
     >
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
-        <div className="absolute -left-40 top-24 h-96 w-96 rounded-full bg-[#247cc9]/5 blur-3xl" />
-        <div className="absolute -right-40 bottom-10 h-96 w-96 rounded-full bg-[#10243a]/5 blur-3xl" />
+        <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
+        <div className="absolute -left-40 top-16 h-[30rem] w-[30rem] rounded-full bg-[#0787ff]/12 blur-[120px]" />
+        <div className="absolute -right-40 bottom-0 h-[30rem] w-[30rem] rounded-full bg-[#35d7ff]/8 blur-[120px]" />
+        <div
+          className="absolute inset-0 opacity-[0.12]"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(41,139,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(41,139,255,.05) 1px, transparent 1px)",
+            backgroundSize: "58px 58px",
+          }}
+        />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
-          <div className="inline-flex items-center gap-3 rounded-full border border-[#247cc9]/20 bg-white px-5 py-2 shadow-sm">
-            <span className="h-2 w-2 rounded-full bg-[#ef4036]" />
-            <span className="text-sm font-semibold tracking-wide text-[#247cc9]">
+          <div className="inline-flex items-center gap-3 rounded-full border border-[#35d7ff]/25 bg-[#0787ff]/10 px-5 py-2 shadow-[0_0_24px_rgba(7,135,255,0.14)] backdrop-blur-xl">
+            <span className="h-2 w-2 rounded-full bg-[#35d7ff] shadow-[0_0_14px_rgba(53,215,255,0.9)]" />
+            <span className="text-sm font-semibold tracking-wide text-[#8edcff]">
               {resolvedBadge}
             </span>
           </div>
 
-          <h2 className="mt-7 text-4xl font-extrabold tracking-tight text-[#10243a] sm:text-5xl lg:text-6xl">
+          <h2 className="mt-7 text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
             {resolvedTitle}
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-600">
+          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-300">
             {resolvedDescription}
           </p>
         </div>
 
         <div className="mt-16 grid gap-8 lg:mt-20 lg:grid-cols-[0.92fr_1.08fr] lg:items-start">
-          <div className="rounded-[30px] border border-slate-200 bg-white p-6 shadow-[0_24px_70px_rgba(16,36,58,0.07)] sm:p-8 lg:p-10">
+          <div className="relative overflow-hidden rounded-[30px] border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/96 via-[#091a31]/96 to-[#061225]/96 p-6 shadow-[0_28px_90px_rgba(0,0,0,0.3)] sm:p-8 lg:p-10">
             <div className="mb-9 flex items-center gap-4">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#247cc9]/10 text-[#247cc9]">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#35d7ff]/25 bg-[#0787ff]/14 text-[#8edcff] shadow-[0_0_24px_rgba(7,135,255,0.14)]">
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -260,10 +268,10 @@ export function ROICalculator({
               </div>
 
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#247cc9]">
+                <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#8edcff]">
                   {copy.inputsEyebrow}
                 </p>
-                <h3 className="mt-1 text-xl font-extrabold text-[#10243a] sm:text-2xl">
+                <h3 className="mt-1 text-xl font-extrabold text-white sm:text-2xl">
                   {copy.inputsTitle}
                 </h3>
               </div>
@@ -271,10 +279,10 @@ export function ROICalculator({
 
             <div className="space-y-7">
               <label className="block">
-                <span className="mb-2 block text-sm font-bold text-[#10243a]">
+                <span className="mb-2 block text-sm font-bold text-white">
                   {resolvedLabels.employees}
                 </span>
-                <span className="mb-3 block text-xs leading-5 text-slate-500">
+                <span className="mb-3 block text-xs leading-5 text-slate-400">
                   {copy.employeesHelper}
                 </span>
                 <input
@@ -288,10 +296,10 @@ export function ROICalculator({
               </label>
 
               <label className="block">
-                <span className="mb-2 block text-sm font-bold text-[#10243a]">
+                <span className="mb-2 block text-sm font-bold text-white">
                   {resolvedLabels.hoursPerWeek}
                 </span>
-                <span className="mb-3 block text-xs leading-5 text-slate-500">
+                <span className="mb-3 block text-xs leading-5 text-slate-400">
                   {copy.hoursHelper}
                 </span>
                 <input
@@ -305,10 +313,10 @@ export function ROICalculator({
               </label>
 
               <label className="block">
-                <span className="mb-2 block text-sm font-bold text-[#10243a]">
+                <span className="mb-2 block text-sm font-bold text-white">
                   {resolvedLabels.hourlyCost}
                 </span>
-                <span className="mb-3 block text-xs leading-5 text-slate-500">
+                <span className="mb-3 block text-xs leading-5 text-slate-400">
                   {copy.costHelper}
                 </span>
 
@@ -333,18 +341,18 @@ export function ROICalculator({
                 </div>
               </label>
 
-              <label className="block rounded-2xl border border-slate-200 bg-slate-50 p-5">
+              <label className="block rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-5">
                 <span className="flex items-start justify-between gap-4">
                   <span>
-                    <span className="block text-sm font-bold text-[#10243a]">
+                    <span className="block text-sm font-bold text-white">
                       {resolvedLabels.automationRate}
                     </span>
-                    <span className="mt-2 block max-w-sm text-xs leading-5 text-slate-500">
+                    <span className="mt-2 block max-w-sm text-xs leading-5 text-slate-400">
                       {copy.automationHelper}
                     </span>
                   </span>
 
-                  <span className="shrink-0 rounded-full border border-[#247cc9]/20 bg-white px-4 py-2 text-sm font-extrabold text-[#247cc9] shadow-sm">
+                  <span className="shrink-0 rounded-full border border-[#35d7ff]/25 bg-[#0787ff]/12 px-4 py-2 text-sm font-extrabold text-[#8edcff] shadow-[0_0_20px_rgba(7,135,255,0.12)]">
                     {automationRate}%
                   </span>
                 </span>
@@ -358,7 +366,7 @@ export function ROICalculator({
                   onChange={(event) =>
                     setAutomationRate(Number(event.target.value))
                   }
-                  className="mt-6 w-full cursor-pointer accent-[#247cc9]"
+                  className="mt-6 w-full cursor-pointer accent-[#0787ff]"
                 />
 
                 <div className="mt-3 flex justify-between text-[11px] font-semibold text-slate-400">
@@ -369,22 +377,22 @@ export function ROICalculator({
               </label>
             </div>
 
-            <div className="mt-7 flex items-start gap-3 rounded-2xl border border-[#247cc9]/15 bg-[#247cc9]/5 px-4 py-4">
-              <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white text-xs font-bold text-[#247cc9] shadow-sm">
+            <div className="mt-7 flex items-start gap-3 rounded-2xl border border-[#168cff]/18 bg-[#0787ff]/8 px-4 py-4">
+              <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#0787ff]/14 text-xs font-bold text-[#8edcff] shadow-[0_0_16px_rgba(7,135,255,0.12)]">
                 i
               </span>
-              <p className="text-sm leading-6 text-slate-600">
+              <p className="text-sm leading-6 text-slate-400">
                 {copy.calculateNote}
               </p>
             </div>
           </div>
 
           <div className="lg:sticky lg:top-8">
-            <div className="overflow-hidden rounded-[30px] border border-[#10243a] bg-[#10243a] shadow-[0_28px_80px_rgba(16,36,58,0.18)]">
+            <div className="overflow-hidden rounded-[30px] border border-[#168cff]/24 bg-gradient-to-br from-[#0a1d36] via-[#07172b] to-[#061225] shadow-[0_30px_100px_rgba(0,0,0,0.34)]">
               <div className="p-6 sm:p-8 lg:p-10">
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#7fc2f2]">
+                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#8edcff]">
                       {copy.resultsEyebrow}
                     </p>
                     <h3 className="mt-2 text-2xl font-extrabold text-white sm:text-3xl">
@@ -392,28 +400,28 @@ export function ROICalculator({
                     </h3>
                   </div>
 
-                  <span className="rounded-full border border-white/10 bg-white/10 px-4 py-2 text-xs font-bold text-white">
+                  <span className="rounded-full border border-[#35d7ff]/20 bg-[#0787ff]/12 px-4 py-2 text-xs font-bold text-[#dff7ff]">
                     {savingsLevel}
                   </span>
                 </div>
 
-                <div className="mt-9 rounded-[24px] border border-white/10 bg-white/[0.06] p-6">
+                <div className="mt-9 rounded-[24px] border border-[#168cff]/18 bg-white/[0.035] p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.03)]">
                   <p className="text-sm font-medium text-slate-300">
                     {resolvedLabels.yearlySavings}
                   </p>
-                  <p className="mt-3 break-words text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                  <p className="mt-3 break-words bg-gradient-to-r from-white via-[#bfeaff] to-[#35d7ff] bg-clip-text text-4xl font-extrabold tracking-tight text-transparent sm:text-5xl lg:text-6xl">
                     {formatCurrency(calculations.yearlySavings)}
                   </p>
                   <div className="mt-5 h-1.5 overflow-hidden rounded-full bg-white/10">
                     <div
-                      className="h-full rounded-full bg-[#58b5f5] transition-all duration-500"
+                      className="h-full rounded-full bg-gradient-to-r from-[#0787ff] via-[#29b6ff] to-[#35d7ff] shadow-[0_0_18px_rgba(53,215,255,0.35)] transition-all duration-500"
                       style={{ width: `${automationRate}%` }}
                     />
                   </div>
                 </div>
 
                 <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                  <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-5">
+                  <div className="rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-5">
                     <p className="text-sm text-slate-300">
                       {resolvedLabels.monthlySavings}
                     </p>
@@ -422,12 +430,12 @@ export function ROICalculator({
                     </p>
                   </div>
 
-                  <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-5">
+                  <div className="rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-5">
                     <p className="text-sm text-slate-300">
                       {resolvedLabels.hoursSaved}
                     </p>
                     <div className="mt-2 flex items-end gap-2">
-                      <p className="text-3xl font-extrabold text-[#7fc2f2]">
+                      <p className="text-3xl font-extrabold text-[#8edcff]">
                         {formatNumber(calculations.hoursSaved)}
                       </p>
                       <span className="pb-1 text-xs font-semibold text-slate-300">
@@ -437,7 +445,7 @@ export function ROICalculator({
                   </div>
                 </div>
 
-                <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-5">
+                <div className="mt-6 rounded-2xl border border-[#168cff]/18 bg-white/[0.025] p-5">
                   <div className="flex items-center justify-between gap-4">
                     <span className="text-sm text-slate-300">
                       {copy.beforeAutomation}
@@ -458,10 +466,10 @@ export function ROICalculator({
 
                   <div className="mt-5 border-t border-white/10 pt-5">
                     <div className="flex items-center justify-between gap-4">
-                      <span className="text-sm font-bold text-[#7fc2f2]">
+                      <span className="text-sm font-bold text-[#8edcff]">
                         {copy.reduction}
                       </span>
-                      <span className="rounded-full bg-[#247cc9] px-3 py-1.5 text-sm font-extrabold text-white">
+                      <span className="rounded-full bg-gradient-to-r from-[#0787ff] to-[#35d7ff] px-3 py-1.5 text-sm font-extrabold text-white shadow-[0_0_18px_rgba(7,135,255,0.25)]">
                         {automationRate}%
                       </span>
                     </div>
@@ -472,7 +480,7 @@ export function ROICalculator({
               <div className="border-t border-white/10 bg-white/[0.04] px-6 py-6 sm:px-8 lg:px-10">
                 <div className="grid gap-5 sm:grid-cols-2">
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#7fc2f2]">
+                    <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#8edcff]">
                       {copy.reclaimedTime}
                     </p>
                     <p className="mt-2 text-sm leading-6 text-slate-300">
@@ -485,7 +493,7 @@ export function ROICalculator({
                   </div>
 
                   <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#7fc2f2]">
+                    <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#8edcff]">
                       {copy.annualImpact}
                     </p>
                     <p className="mt-2 text-sm leading-6 text-slate-300">
@@ -496,13 +504,13 @@ export function ROICalculator({
               </div>
             </div>
 
-            <div className="mt-5 rounded-[26px] border border-slate-200 bg-white p-6 shadow-[0_18px_55px_rgba(16,36,58,0.06)] sm:p-7">
+            <div className="mt-5 rounded-[26px] border border-[#168cff]/20 bg-gradient-to-r from-[#0a1d36] to-[#07172b] p-6 shadow-[0_22px_70px_rgba(0,0,0,0.24)] sm:p-7">
               <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
                 <div>
-                  <h4 className="text-xl font-extrabold text-[#10243a]">
+                  <h4 className="text-xl font-extrabold text-white">
                     {copy.potentialTitle}
                   </h4>
-                  <p className="mt-2 text-sm leading-6 text-slate-500">
+                  <p className="mt-2 text-sm leading-6 text-slate-400">
                     {resolvedLabels.disclaimer}
                   </p>
                 </div>
@@ -511,7 +519,7 @@ export function ROICalculator({
                   href="https://wa.me/972544777277"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-[#247cc9] px-6 py-3.5 text-sm font-bold text-white !text-white shadow-[0_12px_35px_rgba(36,124,201,0.2)] transition hover:-translate-y-0.5 hover:bg-[#1d67aa]"
+                  className="inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-gradient-to-r from-[#0787ff] to-[#0567d8] px-6 py-3.5 text-sm font-bold !text-white shadow-[0_18px_50px_rgba(7,135,255,0.24)] transition hover:-translate-y-0.5 hover:from-[#159cff] hover:to-[#0787ff]"
                 >
                   <span>{copy.cta}</span>
                   <svg
