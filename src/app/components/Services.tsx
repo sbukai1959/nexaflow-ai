@@ -254,7 +254,7 @@ export default function Services({ language = "he" }: ServicesProps) {
     <section
       id="services"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-[#04101f] py-24 text-white sm:py-28"
+      className="relative overflow-hidden bg-[#04101f] pt-16 pb-24 text-white sm:pt-20 sm:pb-28"
     >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute left-1/2 top-0 h-px w-full max-w-7xl -translate-x-1/2 bg-gradient-to-r from-transparent via-[#168cff]/30 to-transparent" />
@@ -290,34 +290,37 @@ export default function Services({ language = "he" }: ServicesProps) {
           </p>
         </div>
 
-        <div className="mt-16 grid gap-6 md:grid-cols-2 lg:mt-20 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:mt-16 lg:grid-cols-3">
           {services.map((service, index) => (
             <article
               key={service.title}
-              className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-[#168cff]/16 bg-gradient-to-br from-[#0a1a31]/95 to-[#061225]/95 p-7 shadow-[0_24px_70px_rgba(0,0,0,0.22)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#35d7ff]/35 hover:shadow-[0_28px_80px_rgba(7,135,255,0.16)] sm:p-8"
+              className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-[#168cff]/16 bg-gradient-to-br from-[#0a1a31]/95 to-[#061225]/95 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.22)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-[#35d7ff]/35 hover:shadow-[0_28px_80px_rgba(7,135,255,0.16)] sm:p-8"
             >
-              <div className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-[#0787ff] to-[#35d7ff] transition-transform duration-300 group-hover:scale-x-100" />
-              <div className="absolute -right-16 -top-16 h-32 w-32 rounded-full bg-[#0787ff]/8 blur-3xl transition duration-300 group-hover:bg-[#0787ff]/14" />
+              <div className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-[#0787ff] to-[#35d7ff] shadow-[0_0_18px_rgba(53,215,255,0.55)] transition-transform duration-300 group-hover:scale-x-100" />
 
               <div className="relative flex items-start justify-between gap-6">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-[#168cff]/24 bg-[#0787ff]/12 text-[#7fdcff] shadow-[0_0_20px_rgba(7,135,255,0.08)] transition duration-300 group-hover:border-[#35d7ff]/35 group-hover:bg-[#0787ff]/18 group-hover:shadow-[0_0_28px_rgba(7,135,255,0.18)]">
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-[#168cff]/24 bg-[#0787ff]/12 text-[#7fdcff] shadow-[0_0_18px_rgba(7,135,255,0.12)] transition-all duration-300 group-hover:scale-110 group-hover:border-[#35d7ff]/40 group-hover:bg-[#0787ff]/20 group-hover:shadow-[0_0_36px_rgba(53,215,255,0.28)]">
                   {service.icon}
                 </div>
 
-                <span className="text-sm font-semibold tracking-[0.2em] text-slate-600 transition group-hover:text-slate-400">
+                <span
+                  className="text-sm font-semibold tracking-[0.2em] text-slate-600 transition 
+                
+                group-hover:text-slate-400"
+                >
                   {String(index + 1).padStart(2, "0")}
                 </span>
               </div>
 
-              <h3 className="relative mt-8 text-2xl font-bold tracking-tight text-white">
+              <h3 className="relative mt-6 text-2xl font-bold tracking-tight text-white transition duration-300 group-hover:text-[#9edcff]">
                 {service.title}
               </h3>
 
-              <p className="relative mt-4 text-base leading-8 text-slate-400">
+              <p className="relative mt-3 text-base leading-8 text-slate-400">
                 {service.description}
               </p>
 
-              <div className="relative mt-6 flex flex-wrap gap-2">
+              <div className="relative mt-5 flex flex-wrap gap-2">
                 {service.examples.map((example) => (
                   <span
                     key={example}
@@ -328,7 +331,7 @@ export default function Services({ language = "he" }: ServicesProps) {
                 ))}
               </div>
 
-              <div className="relative mt-auto flex items-center gap-3 pt-8 text-sm font-semibold text-[#7fcfff]">
+              <div className="relative mt-auto flex items-center gap-3 pt-6 text-sm font-semibold text-[#7fcfff]">
                 <span className="h-px w-8 bg-gradient-to-r from-[#0787ff] to-[#35d7ff]/50 transition-all duration-300 group-hover:w-12" />
                 <span>{content.cardLabel}</span>
               </div>

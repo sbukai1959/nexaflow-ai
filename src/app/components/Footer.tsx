@@ -143,48 +143,49 @@ export default function Footer({ language = "he" }: FooterProps) {
       className="relative overflow-hidden border-t border-[#168cff]/15 bg-[#020817] text-white"
     >
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -left-32 top-0 h-96 w-96 rounded-full bg-[#0787ff]/12 blur-[120px]" />
-        <div className="absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-[#35d7ff]/8 blur-[120px]" />
+        <div className="absolute -left-32 top-0 h-80 w-80 rounded-full bg-[#0787ff]/10 blur-[110px]" />
+        <div className="absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-[#35d7ff]/7 blur-[110px]" />
+
         <div
-          className="absolute inset-0 opacity-[0.12]"
+          className="absolute inset-0 opacity-[0.1]"
           style={{
             backgroundImage:
-              "linear-gradient(rgba(41,139,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(41,139,255,.05) 1px, transparent 1px)",
+              "linear-gradient(rgba(41,139,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(41,139,255,.045) 1px, transparent 1px)",
             backgroundSize: "58px 58px",
           }}
         />
       </div>
 
-      <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-6 lg:px-8 lg:py-20">
-        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_0.9fr_1fr]">
+      <div className="relative mx-auto max-w-7xl px-5 pb-12 pt-10 sm:px-6 sm:pb-14 sm:pt-12 lg:px-8 lg:pb-16 lg:pt-14">
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_0.9fr_1fr] lg:gap-10">
           <div>
             <a
               href="#top"
               className="group inline-flex items-center gap-3"
               aria-label="NexaFlow"
             >
-              <span className="relative flex h-12 w-12 items-center justify-center overflow-hidden rounded-2xl border border-[#35d7ff]/30 bg-gradient-to-br from-[#0b97ff] via-[#0876e8] to-[#0346a3] text-lg font-black shadow-[0_0_30px_rgba(7,135,255,0.22)] transition duration-300 group-hover:shadow-[0_0_42px_rgba(7,135,255,0.38)]">
+              <span className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-[#35d7ff]/30 bg-gradient-to-br from-[#0b97ff] via-[#0876e8] to-[#0346a3] text-base font-black shadow-[0_0_24px_rgba(7,135,255,0.2)] transition duration-300 group-hover:shadow-[0_0_36px_rgba(7,135,255,0.34)] sm:h-12 sm:w-12 sm:rounded-2xl sm:text-lg">
                 <span className="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent" />
                 <span className="relative">N</span>
               </span>
 
               <span>
-                <span className="block text-xl font-extrabold tracking-tight text-white">
+                <span className="block text-lg font-extrabold tracking-tight text-white sm:text-xl">
                   Nexa<span className="text-[#159cff]">Flow</span>
                 </span>
-                <span className="block text-xs font-semibold uppercase tracking-[0.16em] text-[#8edcff]">
+                <span className="block text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8edcff] sm:text-xs">
                   Connect. Automate. Grow.
                 </span>
               </span>
             </a>
 
-            <p className="mt-6 max-w-md text-sm leading-7 text-slate-300">
+            <p className="mt-5 max-w-md text-sm leading-7 text-slate-300">
               {content.description}
             </p>
 
             <a
               href="#top"
-              className="mt-7 inline-flex items-center gap-2 rounded-full border border-[#168cff]/25 bg-white/[0.04] px-4 py-2.5 text-sm font-bold text-slate-200 transition hover:border-[#35d7ff]/40 hover:bg-[#0787ff]/10 hover:text-white"
+              className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#168cff]/25 bg-white/[0.04] px-4 py-2.5 text-sm font-bold text-slate-200 transition hover:border-[#35d7ff]/40 hover:bg-[#0787ff]/10 hover:text-white"
             >
               <ArrowUpIcon />
               {content.backToTop}
@@ -196,7 +197,7 @@ export default function Footer({ language = "he" }: FooterProps) {
               {content.navigationTitle}
             </h3>
 
-            <nav className="mt-5 space-y-3">
+            <nav className="mt-4 space-y-2.5">
               {navigationLinks.map((link) => (
                 <a
                   key={link.href}
@@ -214,7 +215,7 @@ export default function Footer({ language = "he" }: FooterProps) {
               {content.servicesTitle}
             </h3>
 
-            <div className="mt-5 space-y-3">
+            <div className="mt-4 space-y-2.5">
               {content.services.map((service) => (
                 <p key={service} className="text-sm text-slate-400">
                   {service}
@@ -228,12 +229,12 @@ export default function Footer({ language = "he" }: FooterProps) {
               {content.contactTitle}
             </h3>
 
-            <div className="mt-5 space-y-4">
+            <div className="mt-4 space-y-3">
               <a
                 href={whatsappUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center gap-3 rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-4 transition hover:border-[#35d7ff]/35 hover:bg-[#0787ff]/10"
+                className="group flex items-center gap-3 rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-3.5 transition hover:border-[#35d7ff]/35 hover:bg-[#0787ff]/10"
               >
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#168cff]/20 bg-[#0787ff]/12 text-[#8edcff] transition group-hover:shadow-[0_0_20px_rgba(7,135,255,0.22)]">
                   <MessageIcon />
@@ -251,7 +252,7 @@ export default function Footer({ language = "he" }: FooterProps) {
 
               <a
                 href={`mailto:${CONTACT_EMAIL}`}
-                className="group flex items-center gap-3 rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-4 transition hover:border-[#35d7ff]/35 hover:bg-[#0787ff]/10"
+                className="group flex items-center gap-3 rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-3.5 transition hover:border-[#35d7ff]/35 hover:bg-[#0787ff]/10"
               >
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#168cff]/20 bg-[#0787ff]/12 text-[#8edcff] transition group-hover:shadow-[0_0_20px_rgba(7,135,255,0.22)]">
                   <MailIcon />
@@ -270,8 +271,8 @@ export default function Footer({ language = "he" }: FooterProps) {
           </div>
         </div>
 
-        <div className="mt-14 border-t border-[#168cff]/15 pt-7">
-          <div className="flex flex-col gap-4 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 border-t border-[#168cff]/15 pt-6">
+          <div className="flex flex-col gap-3 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
             <p>
               © {currentYear} NexaFlow. {content.rights}
             </p>

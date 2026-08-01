@@ -185,7 +185,7 @@ export default function CaseStudy({ language }: CaseStudyProps) {
     <section
       id="case-study"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-[#061225] py-28 text-white sm:py-32"
+      className="relative overflow-hidden bg-[#061225] pt-16 pb-24 text-white sm:pt-20 sm:pb-28"
     >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
@@ -219,10 +219,10 @@ export default function CaseStudy({ language }: CaseStudyProps) {
           </p>
         </div>
 
-        <div className="mt-20 grid gap-8 lg:grid-cols-[0.88fr_1.12fr] lg:items-stretch">
-          <div className="relative overflow-hidden rounded-[30px] border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/96 via-[#091a31]/96 to-[#061225]/96 p-8 shadow-[0_28px_90px_rgba(0,0,0,0.3)] sm:p-10">
+        <div className="mt-12 grid gap-8 lg:grid-cols-[0.88fr_1.12fr] lg:items-stretch">
+          <div className="relative overflow-hidden rounded-[30px] border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/96 via-[#091a31]/96 to-[#061225]/96 p-6 shadow-[0_28px_90px_rgba(0,0,0,0.3)] sm:p-10">
             <div className="flex items-start gap-5">
-              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-[#35d7ff]/25 bg-[#0787ff]/14 text-[#8edcff] shadow-[0_0_28px_rgba(7,135,255,0.16)]">
+              <div className="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-2xl border border-[#35d7ff]/25 bg-[#0787ff]/14 text-[#8edcff] shadow-[0_0_32px_rgba(7,135,255,0.18)] transition duration-300 group-hover:scale-105">
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -251,12 +251,12 @@ export default function CaseStudy({ language }: CaseStudyProps) {
               </div>
             </div>
 
-            <div className="mt-6 rounded-2xl border border-amber-300/20 bg-amber-300/10 px-4 py-4">
+            <div className="mt-6 rounded-2xl border border-[#168cff]/20 bg-[#0787ff]/10 px-4 py-4">
               <div className="flex items-start gap-3">
-                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-amber-300/15 text-xs font-bold text-amber-200">
+                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#0787ff]/20 text-xs font-bold text-[#8edcff]">
                   i
                 </span>
-                <p className="text-sm leading-6 text-amber-100/90">
+                <p className="text-sm leading-6 text-[#cceeff]">
                   {text.confidentiality}
                 </p>
               </div>
@@ -266,7 +266,7 @@ export default function CaseStudy({ language }: CaseStudyProps) {
               {text.processAreas.map((area) => (
                 <span
                   key={area.name}
-                  className="rounded-full border border-[#168cff]/20 bg-white/[0.035] px-4 py-2 text-sm font-semibold text-slate-300 transition hover:border-[#35d7ff]/30 hover:bg-[#0787ff]/10"
+                  className="rounded-full border border-[#168cff]/20 bg-white/[0.035] px-4 py-2 text-sm font-semibold text-slate-300 transition hover:border-[#35d7ff]/35 hover:bg-[#0787ff]/14 hover:text-white"
                 >
                   {area.name}
                 </span>

@@ -248,7 +248,7 @@ export default function Pricing({ language = "he" }: PricingProps) {
     <section
       id="pricing"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-[#04101f] py-24 text-white sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-[#04101f] pt-16 pb-24 text-white sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32"
     >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
@@ -271,7 +271,7 @@ export default function Pricing({ language = "he" }: PricingProps) {
           </p>
         </div>
 
-        <div className="mx-auto mt-10 max-w-5xl rounded-3xl border border-[#168cff]/20 bg-[#0787ff]/10 px-5 py-5 shadow-sm sm:px-7">
+        <div className="mx-auto mt-6 max-w-5xl rounded-3xl border border-[#168cff]/20 bg-[#0787ff]/10 px-5 py-5 shadow-sm sm:px-7">
           <div className="flex flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-start">
             <div className="flex items-center gap-3 text-[#d8f5ff]">
               <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#0a1d36] border border-[#168cff]/20">
@@ -288,17 +288,17 @@ export default function Pricing({ language = "he" }: PricingProps) {
               </div>
             </div>
 
-            <span className="rounded-full border border-[#168cff]/20 bg-[#0787ff]/10 px-4 py-2 text-sm font-bold text-[#8edcff]">
+            <span className="rounded-full border border-[#35d7ff]/30 bg-gradient-to-r from-[#0787ff] to-[#35d7ff] px-5 py-2.5 text-sm font-bold text-white shadow-[0_0_20px_rgba(53,215,255,0.25)]">
               {content.offerNote}
             </span>
           </div>
         </div>
 
-        <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-3">
+        <div className="mt-8 grid items-stretch gap-6 lg:grid-cols-3">
           {content.plans.map((plan) => (
             <article
               key={plan.name}
-              className={`group relative flex h-full flex-col rounded-[28px] border bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-7 transition duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-8 ${
+              className={`group relative flex h-full flex-col rounded-[28px] border bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-6 transition duration-300 hover:-translate-y-1 hover:scale-[1.01] hover:shadow-xl sm:p-8 ${
                 plan.highlighted
                   ? "border-[#35d7ff]/40 shadow-[0_0_50px_rgba(7,135,255,.18)] ring-1 ring-[#35d7ff]/40"
                   : "border-[#168cff]/20 shadow-[0_20px_60px_rgba(0,0,0,.25)]"
@@ -311,7 +311,7 @@ export default function Pricing({ language = "he" }: PricingProps) {
               )}
 
               <div className={plan.badge ? "pt-3" : ""}>
-                <h3 className="text-2xl font-extrabold text-white">
+                <h3 className="text-3xl font-extrabold text-white">
                   {plan.name}
                 </h3>
 

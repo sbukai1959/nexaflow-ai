@@ -246,7 +246,7 @@ export default function Contact({ language = "he" }: ContactProps) {
     <section
       id="contact"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-[#04101f] py-24 text-white sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-[#04101f] pt-16 pb-20 text-white sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28"
     >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
@@ -277,8 +277,8 @@ export default function Contact({ language = "he" }: ContactProps) {
           </p>
         </div>
 
-        <div className="mt-14 grid gap-8 lg:grid-cols-[1.08fr_0.92fr] lg:items-start">
-          <div className="rounded-[30px] border border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-6 shadow-[0_28px_90px_rgba(0,0,0,.30)] sm:p-8 lg:p-10">
+        <div className="mt-8 grid gap-8 lg:grid-cols-[1.08fr_0.92fr] lg:items-start">
+          <div className="rounded-[30px] border border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-5 shadow-[0_28px_90px_rgba(0,0,0,.30)] sm:p-8 lg:p-10">
             <div>
               <h3 className="text-2xl font-extrabold text-white">
                 {content.formTitle}
@@ -288,10 +288,10 @@ export default function Contact({ language = "he" }: ContactProps) {
               </p>
             </div>
 
-            <form onSubmit={handleSubmit} className="mt-8">
-              <div className="grid gap-6 sm:grid-cols-2">
+            <form onSubmit={handleSubmit} className="mt-6">
+              <div className="grid gap-5 sm:grid-cols-2">
                 <label className="block">
-                  <span className="mb-2 block text-sm font-bold text-slate-900">
+                  <span className="mb-2 block text-sm font-bold text-slate-300">
                     {content.name}
                   </span>
                   <input
@@ -306,7 +306,7 @@ export default function Contact({ language = "he" }: ContactProps) {
                 </label>
 
                 <label className="block">
-                  <span className="mb-2 block text-sm font-bold text-slate-900">
+                  <span className="mb-2 block text-sm font-bold text-slate-300">
                     {content.business}
                   </span>
                   <input
@@ -321,7 +321,7 @@ export default function Contact({ language = "he" }: ContactProps) {
                 </label>
 
                 <label className="block">
-                  <span className="mb-2 block text-sm font-bold text-slate-900">
+                  <span className="mb-2 block text-sm font-bold text-slate-300">
                     {content.phone}
                   </span>
                   <input
@@ -336,7 +336,7 @@ export default function Contact({ language = "he" }: ContactProps) {
                 </label>
 
                 <label className="block">
-                  <span className="mb-2 block text-sm font-bold text-slate-900">
+                  <span className="mb-2 block text-sm font-bold text-slate-300">
                     {content.email}
                   </span>
                   <input
@@ -352,11 +352,11 @@ export default function Contact({ language = "he" }: ContactProps) {
               </div>
 
               <label className="mt-6 block">
-                <span className="mb-2 block text-sm font-bold text-slate-900">
+                <span className="mb-2 block text-sm font-bold text-slate-300">
                   {content.challenge}
                 </span>
                 <textarea
-                  rows={5}
+                  rows={4}
                   value={form.challenge}
                   onChange={(event) =>
                     handleChange("challenge", event.target.value)
@@ -376,7 +376,7 @@ export default function Contact({ language = "he" }: ContactProps) {
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="inline-flex min-h-12 items-center justify-center rounded-2xl bg-gradient-to-r from-[#0787ff] to-[#0567d8] px-7 py-3 text-sm font-extrabold text-white shadow-[0_18px_50px_rgba(7,135,255,.24)] transition hover:-translate-y-0.5 hover:from-[#159cff] hover:to-[#0787ff] focus:outline-none focus:ring-4 focus:ring-[#168cff]/20 disabled:cursor-not-allowed disabled:opacity-60"
+                  className="inline-flex min-h-12 w-full sm:w-auto items-center justify-center rounded-2xl bg-gradient-to-r from-[#0787ff] to-[#0567d8] px-7 py-3 text-sm font-extrabold text-white shadow-[0_18px_50px_rgba(7,135,255,.24)] transition hover:-translate-y-0.5 hover:from-[#159cff] hover:to-[#0787ff] focus:outline-none focus:ring-4 focus:ring-[#168cff]/20 disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {submitting ? content.sending : content.submit}
                 </button>

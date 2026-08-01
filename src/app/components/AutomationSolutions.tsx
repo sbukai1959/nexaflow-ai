@@ -300,7 +300,7 @@ export default function AutomationSolutions({
     <section
       id="automation-solutions"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-[#0b1b30] py-24 text-white sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-[#0b1b30] pt-16 pb-24 text-white sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32"
     >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
@@ -341,38 +341,38 @@ export default function AutomationSolutions({
           </p>
         </div>
 
-        <div className="mt-16 grid gap-6 md:grid-cols-2 lg:mt-20 lg:grid-cols-3">
+        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:mt-14 lg:grid-cols-3">
           {text.solutions.map((solution, index) => (
             <article
               key={solution.title}
-              className="group relative flex min-h-[360px] flex-col overflow-hidden rounded-[28px] border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-8 shadow-[0_26px_80px_rgba(0,0,0,0.28)] transition-all duration-300 hover:-translate-y-2 hover:border-[#35d7ff]/45 hover:shadow-[0_30px_90px_rgba(7,135,255,0.2)] sm:p-10"
+              className="group relative flex min-h-[330px] flex-col overflow-hidden rounded-[28px] border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-6 shadow-[0_26px_80px_rgba(0,0,0,0.28)] transition-all duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:border-[#35d7ff]/45 hover:shadow-[0_30px_90px_rgba(7,135,255,0.2)] sm:min-h-[360px] sm:p-10"
             >
-              <div className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-[#0787ff] via-[#29b6ff] to-[#35d7ff] transition-transform duration-300 group-hover:scale-x-100" />
+              <div className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-[#0787ff] via-[#29b6ff] to-[#35d7ff] transition-all duration-300 group-hover:scale-x-100 group-hover:shadow-[0_0_20px_rgba(53,215,255,0.55)]" />
 
               <div className="absolute -right-16 -top-16 h-36 w-36 rounded-full bg-[#0787ff]/10 blur-3xl transition duration-300 group-hover:bg-[#0787ff]/18" />
               <div className="relative flex items-start justify-between gap-6">
-                <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-[#168cff]/28 bg-[#0787ff]/12 text-[#8edcff] shadow-[0_0_24px_rgba(7,135,255,0.12)] transition duration-300 group-hover:border-[#35d7ff]/45 group-hover:bg-[#0787ff]/20 group-hover:shadow-[0_0_34px_rgba(7,135,255,0.24)]">
+                <div className="flex h-[72px] w-[72px] items-center justify-center rounded-2xl border border-[#168cff]/28 bg-[#0787ff]/12 text-[#8edcff] shadow-[0_0_24px_rgba(7,135,255,0.12)] transition-all duration-300 group-hover:scale-105 group-hover:border-[#35d7ff]/45 group-hover:bg-[#0787ff]/20 group-hover:shadow-[0_0_38px_rgba(53,215,255,0.28)]">
                   {solution.icon}
                 </div>
 
-                <span className="text-sm font-semibold tracking-[0.18em] text-slate-500 transition group-hover:text-slate-300">
+                <span className="text-sm font-semibold tracking-[0.18em] text-[#5fbcff]/75 transition duration-300 group-hover:text-[#8edcff]">
                   {String(index + 1).padStart(2, "0")}
                 </span>
               </div>
 
-              <p className="relative mt-8 text-xs font-bold uppercase tracking-[0.16em] text-[#8edcff]">
+              <p className="relative mt-6 text-xs font-bold uppercase tracking-[0.16em] text-[#8edcff]">
                 {solution.label}
               </p>
 
-              <h3 className="relative mt-3 text-2xl font-bold tracking-tight text-white">
+              <h3 className="relative mt-2 text-2xl font-bold tracking-tight text-white transition duration-300 group-hover:text-[#9edcff]">
                 {solution.title}
               </h3>
 
-              <p className="relative mt-4 leading-8 text-slate-400">
+              <p className="relative mt-3 leading-8 text-slate-400">
                 {solution.description}
               </p>
 
-              <div className="mt-6">
+              <div className="mt-5">
                 <p className="text-xs font-bold uppercase tracking-[0.14em] text-slate-500">
                   {text.cardLabel}
                 </p>
@@ -381,7 +381,7 @@ export default function AutomationSolutions({
                   {solution.examples.map((example) => (
                     <span
                       key={example}
-                      className="rounded-full border border-[#168cff]/20 bg-white/[0.035] px-3 py-1.5 text-xs font-semibold text-slate-300 transition duration-200 group-hover:border-[#35d7ff]/30 group-hover:bg-[#0787ff]/10"
+                      className="rounded-full border border-[#168cff]/20 bg-white/[0.035] px-3 py-1.5 text-xs font-semibold text-slate-300 transition duration-200 hover:border-[#35d7ff]/40 hover:bg-[#0787ff]/14 hover:text-white group-hover:border-[#35d7ff]/30 group-hover:bg-[#0787ff]/12 group-hover:text-white"
                     >
                       {example}
                     </span>
@@ -389,7 +389,7 @@ export default function AutomationSolutions({
                 </div>
               </div>
 
-              <div className="mt-auto pt-8">
+              <div className="mt-auto pt-6">
                 <div className="h-px w-full bg-gradient-to-r from-[#0787ff]/50 via-[#35d7ff]/20 to-transparent" />
               </div>
             </article>

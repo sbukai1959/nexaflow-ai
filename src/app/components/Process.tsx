@@ -130,7 +130,7 @@ export default function Process({ language }: ProcessProps) {
     <section
       id="process"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-[#081626] py-24 text-white sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-[#081626] pt-16 pb-24 text-white sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32"
     >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute left-1/2 top-0 h-px w-full max-w-7xl -translate-x-1/2 bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
@@ -160,25 +160,25 @@ export default function Process({ language }: ProcessProps) {
             {content.title}
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+          <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-300">
             {content.description}
           </p>
         </div>
 
-        <div className="relative mt-16 lg:mt-20">
-          <div className="absolute left-[12.5%] right-[12.5%] top-8 hidden h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent lg:block" />
+        <div className="relative mt-10 lg:mt-14">
+          <div className="absolute left-[12.5%] right-[12.5%] top-7 hidden h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent lg:block" />
 
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {content.steps.map((step) => (
               <article
                 key={step.number}
-                className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-[#168cff]/18 bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-7 shadow-[0_26px_80px_rgba(0,0,0,0.26)] transition-all duration-300 hover:-translate-y-2 hover:border-[#35d7ff]/40 hover:shadow-[0_30px_90px_rgba(7,135,255,0.18)] sm:p-8"
+                className="group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-[#168cff]/18 bg-gradient-to-br from-[#0b213d]/95 via-[#091a31]/95 to-[#061225]/95 p-6 shadow-[0_26px_80px_rgba(0,0,0,0.26)] transition-all duration-300 hover:-translate-y-2 hover:scale-[1.01] hover:border-[#35d7ff]/40 hover:shadow-[0_30px_90px_rgba(7,135,255,0.18)] sm:p-8"
               >
-                <div className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-[#0787ff] via-[#29b6ff] to-[#35d7ff] transition-transform duration-300 group-hover:scale-x-100" />
+                <div className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-[#0787ff] via-[#29b6ff] to-[#35d7ff] transition-all duration-300 group-hover:scale-x-100 group-hover:shadow-[0_0_20px_rgba(53,215,255,0.55)]" />
                 <div className="absolute -right-16 -top-16 h-36 w-36 rounded-full bg-[#0787ff]/10 blur-3xl transition duration-300 group-hover:bg-[#0787ff]/18" />
 
                 <div className="relative z-10 flex items-center justify-between gap-4">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[#35d7ff]/30 bg-[#0787ff]/14 text-xl font-extrabold text-[#8edcff] shadow-[0_0_28px_rgba(7,135,255,0.14)] transition duration-300 group-hover:border-[#35d7ff]/50 group-hover:bg-[#0787ff]/22 group-hover:shadow-[0_0_38px_rgba(7,135,255,0.24)]">
+                  <div className="flex h-[60px] w-[60px] items-center justify-center rounded-full border border-[#35d7ff]/30 bg-[#0787ff]/14 text-2xl font-extrabold text-[#8edcff] shadow-[0_0_24px_rgba(7,135,255,0.14)] transition-all duration-300 group-hover:scale-105 group-hover:border-[#35d7ff]/50 group-hover:bg-[#0787ff]/22 group-hover:shadow-[0_0_34px_rgba(7,135,255,0.24)] sm:h-16 sm:w-16">
                     {step.icon}
                   </div>
 
@@ -186,22 +186,22 @@ export default function Process({ language }: ProcessProps) {
                     <div className="text-[11px] font-bold uppercase tracking-[0.16em] text-slate-500">
                       {content.stepLabel}
                     </div>
-                    <div className="mt-1 text-xl font-extrabold text-white">
+                    <div className="mt-1 text-xl font-extrabold text-[#8edcff]">
                       {step.number}
                     </div>
                   </div>
                 </div>
 
-                <h3 className="relative mt-7 text-2xl font-bold tracking-tight text-white">
+                <h3 className="relative mt-6 text-2xl font-bold tracking-tight text-white transition duration-300 group-hover:text-[#9edcff]">
                   {step.title}
                 </h3>
 
-                <p className="relative mt-4 leading-8 text-slate-400">
+                <p className="relative mt-3 leading-8 text-slate-400">
                   {step.description}
                 </p>
 
-                <div className="relative mt-auto pt-7">
-                  <div className="rounded-2xl border border-[#168cff]/20 bg-[#0787ff]/10 px-4 py-3 text-sm font-semibold leading-6 text-[#9cddff] shadow-[inset_0_1px_0_rgba(255,255,255,0.03)]">
+                <div className="relative mt-auto pt-6">
+                  <div className="rounded-2xl border border-[#168cff]/20 bg-[#0787ff]/10 px-4 py-3 text-sm font-semibold leading-6 text-[#9cddff] shadow-[inset_0_1px_0_rgba(255,255,255,0.03)] transition duration-300 group-hover:border-[#35d7ff]/30 group-hover:bg-[#0787ff]/14">
                     {step.outcome}
                   </div>
                 </div>
@@ -210,14 +210,14 @@ export default function Process({ language }: ProcessProps) {
           </div>
         </div>
 
-        <div className="relative mt-16 overflow-hidden rounded-[30px] border border-[#168cff]/22 bg-gradient-to-r from-[#07172b] via-[#0a203b] to-[#07172b] px-6 py-8 shadow-[0_28px_90px_rgba(0,0,0,0.3)] sm:px-10 lg:mt-20">
+        <div className="relative mt-12 overflow-hidden rounded-[30px] border border-[#168cff]/22 bg-gradient-to-r from-[#07172b] via-[#0a203b] to-[#07172b] px-6 py-7 shadow-[0_28px_90px_rgba(0,0,0,0.3)] sm:px-10 sm:py-8 lg:mt-16">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(7,135,255,0.15),transparent_55%)]" />
-          <div className="relative grid items-center gap-8 lg:grid-cols-[0.8fr_2.2fr]">
+          <div className="relative grid items-center gap-7 lg:grid-cols-[0.8fr_2.2fr]">
             <p className="text-sm font-bold uppercase tracking-[0.16em] text-[#8edcff]">
               {content.outcomesTitle}
             </p>
 
-            <div className="grid gap-6 sm:grid-cols-3">
+            <div className="grid gap-5 sm:grid-cols-3">
               {content.outcomes.map((outcome) => (
                 <div
                   key={outcome.label}

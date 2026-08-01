@@ -134,7 +134,7 @@ function PlusIcon({ open }: { open: boolean }) {
   return (
     <span
       aria-hidden="true"
-      className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-white text-[#8edcff] shadow-sm"
+      className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#35d7ff]/30 bg-white text-[#0787ff] shadow-[0_0_18px_rgba(53,215,255,0.12)] transition duration-300"
     >
       <span className="absolute h-0.5 w-4 rounded-full bg-current" />
       <span
@@ -155,7 +155,7 @@ export default function FAQ({ language = "he" }: FAQProps) {
     <section
       id="faq"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-[#04101f] py-24 text-white sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-[#04101f] pt-16 pb-20 text-white sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28"
     >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
@@ -186,7 +186,7 @@ export default function FAQ({ language = "he" }: FAQProps) {
           </p>
         </div>
 
-        <div className="mx-auto mt-14 max-w-4xl space-y-4">
+        <div className="mx-auto mt-10 max-w-4xl space-y-3.5">
           {content.items.map((item, index) => {
             const isOpen = openIndex === index;
             const panelId = `faq-panel-${index}`;
@@ -212,7 +212,7 @@ export default function FAQ({ language = "he" }: FAQProps) {
                         current === index ? null : index,
                       )
                     }
-                    className="flex w-full items-center justify-between gap-5 px-5 py-5 text-start sm:px-7 sm:py-6"
+                    className="flex min-h-[76px] w-full items-center justify-between gap-4 px-5 py-4 text-start sm:min-h-0 sm:gap-5 sm:px-7 sm:py-6"
                   >
                     <span className="text-base font-extrabold leading-7 text-white sm:text-lg">
                       {item.question}
@@ -233,7 +233,7 @@ export default function FAQ({ language = "he" }: FAQProps) {
                   }`}
                 >
                   <div className="overflow-hidden">
-                    <p className="border-t border-[#168cff]/15 px-5 py-5 text-sm leading-7 text-slate-300 sm:px-7 sm:py-6 sm:text-base">
+                    <p className="border-t border-[#168cff]/15 px-5 py-4 text-sm leading-7 text-slate-300 sm:px-7 sm:py-6 sm:text-base">
                       {item.answer}
                     </p>
                   </div>
@@ -243,7 +243,7 @@ export default function FAQ({ language = "he" }: FAQProps) {
           })}
         </div>
 
-        <div className="mx-auto mt-12 max-w-4xl rounded-[28px] border border-[#168cff]/20 bg-gradient-to-r from-[#0a1d36] to-[#07172b] p-6 text-center shadow-[0_20px_60px_rgba(15,23,42,0.07)] sm:p-8">
+        <div className="mx-auto mt-10 max-w-4xl rounded-[28px] border border-[#168cff]/20 bg-gradient-to-r from-[#0a1d36] to-[#07172b] p-6 text-center shadow-[0_20px_60px_rgba(15,23,42,0.07)] sm:p-8">
           <h3 className="text-2xl font-extrabold text-white">
             {content.ctaTitle}
           </h3>

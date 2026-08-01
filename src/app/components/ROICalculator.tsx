@@ -191,7 +191,7 @@ export function ROICalculator({
         : copy.high;
 
   const inputClassName =
-    "w-full rounded-2xl border border-[#168cff]/20 bg-white/[0.035] px-4 py-4 text-base font-semibold text-white outline-none transition duration-200 placeholder:text-slate-500 hover:border-[#35d7ff]/30 focus:border-[#35d7ff]/55 focus:bg-[#0a1d36] focus:ring-4 focus:ring-[#0787ff]/12";
+    "w-full rounded-2xl border border-[#168cff]/20 bg-white/[0.035] px-4 py-3.5 text-base font-semibold text-white outline-none transition duration-200 placeholder:text-slate-500 hover:border-[#35d7ff]/30 focus:border-[#35d7ff]/55 focus:bg-[#0a1d36] focus:ring-4 focus:ring-[#0787ff]/12";
 
   const updateNumber =
     (
@@ -214,7 +214,7 @@ export function ROICalculator({
     <section
       id="roi"
       dir={isHebrew ? "rtl" : "ltr"}
-      className="relative overflow-hidden bg-[#05111f] py-24 text-white sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-[#05111f] pt-16 pb-24 text-white sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32"
     >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#35d7ff]/35 to-transparent" />
@@ -248,9 +248,9 @@ export function ROICalculator({
           </p>
         </div>
 
-        <div className="mt-16 grid gap-8 lg:mt-20 lg:grid-cols-[0.92fr_1.08fr] lg:items-start">
-          <div className="relative overflow-hidden rounded-[30px] border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/96 via-[#091a31]/96 to-[#061225]/96 p-6 shadow-[0_28px_90px_rgba(0,0,0,0.3)] sm:p-8 lg:p-10">
-            <div className="mb-9 flex items-center gap-4">
+        <div className="mt-10 grid gap-8 lg:mt-14 lg:grid-cols-[0.92fr_1.08fr] lg:items-start">
+          <div className="relative overflow-hidden rounded-[30px] border border-[#168cff]/20 bg-gradient-to-br from-[#0b213d]/96 via-[#091a31]/96 to-[#061225]/96 p-5 shadow-[0_28px_90px_rgba(0,0,0,0.3)] sm:p-8 lg:p-10">
+            <div className="mb-7 flex items-center gap-4">
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#35d7ff]/25 bg-[#0787ff]/14 text-[#8edcff] shadow-[0_0_24px_rgba(7,135,255,0.14)]">
                 <svg
                   viewBox="0 0 24 24"
@@ -277,7 +277,7 @@ export function ROICalculator({
               </div>
             </div>
 
-            <div className="space-y-7">
+            <div className="space-y-5">
               <label className="block">
                 <span className="mb-2 block text-sm font-bold text-white">
                   {resolvedLabels.employees}
@@ -341,7 +341,7 @@ export function ROICalculator({
                 </div>
               </label>
 
-              <label className="block rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-5">
+              <label className="block rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-4 sm:p-5">
                 <span className="flex items-start justify-between gap-4">
                   <span>
                     <span className="block text-sm font-bold text-white">
@@ -366,7 +366,7 @@ export function ROICalculator({
                   onChange={(event) =>
                     setAutomationRate(Number(event.target.value))
                   }
-                  className="mt-6 w-full cursor-pointer accent-[#0787ff]"
+                  className="mt-5 w-full cursor-pointer accent-[#0787ff]"
                 />
 
                 <div className="mt-3 flex justify-between text-[11px] font-semibold text-slate-400">
@@ -377,7 +377,7 @@ export function ROICalculator({
               </label>
             </div>
 
-            <div className="mt-7 flex items-start gap-3 rounded-2xl border border-[#168cff]/18 bg-[#0787ff]/8 px-4 py-4">
+            <div className="mt-5 flex items-start gap-3 rounded-2xl border border-[#168cff]/18 bg-[#0787ff]/8 px-4 py-3.5">
               <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#0787ff]/14 text-xs font-bold text-[#8edcff] shadow-[0_0_16px_rgba(7,135,255,0.12)]">
                 i
               </span>
@@ -389,7 +389,7 @@ export function ROICalculator({
 
           <div className="lg:sticky lg:top-8">
             <div className="overflow-hidden rounded-[30px] border border-[#168cff]/24 bg-gradient-to-br from-[#0a1d36] via-[#07172b] to-[#061225] shadow-[0_30px_100px_rgba(0,0,0,0.34)]">
-              <div className="p-6 sm:p-8 lg:p-10">
+              <div className="p-5 sm:p-8 lg:p-10">
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div>
                     <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#8edcff]">
@@ -405,7 +405,7 @@ export function ROICalculator({
                   </span>
                 </div>
 
-                <div className="mt-9 rounded-[24px] border border-[#168cff]/18 bg-white/[0.035] p-6 shadow-[inset_0_1px_0_rgba(255,255,255,0.03)]">
+                <div className="mt-7 rounded-[24px] border border-[#168cff]/18 bg-white/[0.035] p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.03)] sm:p-6">
                   <p className="text-sm font-medium text-slate-300">
                     {resolvedLabels.yearlySavings}
                   </p>
@@ -420,8 +420,8 @@ export function ROICalculator({
                   </div>
                 </div>
 
-                <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                  <div className="rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-5">
+                <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-4">
+                  <div className="rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-4 sm:p-5">
                     <p className="text-sm text-slate-300">
                       {resolvedLabels.monthlySavings}
                     </p>
@@ -430,7 +430,7 @@ export function ROICalculator({
                     </p>
                   </div>
 
-                  <div className="rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-5">
+                  <div className="rounded-2xl border border-[#168cff]/18 bg-white/[0.035] p-4 sm:p-5">
                     <p className="text-sm text-slate-300">
                       {resolvedLabels.hoursSaved}
                     </p>
@@ -445,7 +445,7 @@ export function ROICalculator({
                   </div>
                 </div>
 
-                <div className="mt-6 rounded-2xl border border-[#168cff]/18 bg-white/[0.025] p-5">
+                <div className="mt-5 rounded-2xl border border-[#168cff]/18 bg-white/[0.025] p-4 sm:p-5">
                   <div className="flex items-center justify-between gap-4">
                     <span className="text-sm text-slate-300">
                       {copy.beforeAutomation}
@@ -477,7 +477,7 @@ export function ROICalculator({
                 </div>
               </div>
 
-              <div className="border-t border-white/10 bg-white/[0.04] px-6 py-6 sm:px-8 lg:px-10">
+              <div className="border-t border-white/10 bg-white/[0.04] px-5 py-5 sm:px-8 sm:py-6 lg:px-10">
                 <div className="grid gap-5 sm:grid-cols-2">
                   <div>
                     <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#8edcff]">
@@ -504,7 +504,7 @@ export function ROICalculator({
               </div>
             </div>
 
-            <div className="mt-5 rounded-[26px] border border-[#168cff]/20 bg-gradient-to-r from-[#0a1d36] to-[#07172b] p-6 shadow-[0_22px_70px_rgba(0,0,0,0.24)] sm:p-7">
+            <div className="mt-4 rounded-[26px] border border-[#168cff]/20 bg-gradient-to-r from-[#0a1d36] to-[#07172b] p-5 shadow-[0_22px_70px_rgba(0,0,0,0.24)] sm:p-7">
               <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
                 <div>
                   <h4 className="text-xl font-extrabold text-white">
