@@ -1,7 +1,6 @@
 "use client";
 
 type Language = "he" | "en";
-import WaveLines from "./WaveLines";
 
 type FooterProps = {
   language?: Language;
